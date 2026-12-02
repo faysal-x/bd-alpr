@@ -1,0 +1,12 @@
+{
+  "format": "onnx",
+  "model": "CRNN 5x conv + BiLSTM(2x96) + CTC",
+  "input_height": 32,
+  "max_width": 320,
+  "width_reduction": 4,
+  "charset_size": 63,
+  "num_classes": 64,
+  "blank_index": 0,
+  "normalise": "(x/255 - 0.5) / 0.5, grayscale",
+  "trained_on": "Datasets/text_rec (LPDB-A real strips)"
+}

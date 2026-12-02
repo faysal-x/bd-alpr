@@ -1,0 +1,31 @@
+{
+  "checkpoint": "/home/faysal/Documents/Projects/bangla-plate-trainer-ov/checkpoints/real_ft/best_model.pt",
+  "onnx_path": "/home/faysal/Documents/Projects/bangla-plate-trainer-ov/exports/onnx/plate_crnn.onnx",
+  "xml_path": "/home/faysal/Documents/Projects/bangla-plate-trainer-ov/bangla_plate_bundle_real/plate_crnn.xml",
+  "bin_path": "/home/faysal/Documents/Projects/bangla-plate-trainer-ov/bangla_plate_bundle_real/plate_crnn.bin",
+  "charset_path": "/home/faysal/Documents/Projects/bangla-plate-trainer-ov/bangla_plate_bundle_real/charset.txt",
+  "meta_path": "/home/faysal/Documents/Projects/bangla-plate-trainer-ov/bangla_plate_bundle_real/model_meta.json",
+  "smoke_test_path": "/home/faysal/Documents/Projects/bangla-plate-trainer-ov/bangla_plate_bundle_real/smoke_test.py",
+  "fp16": true,
+  "onnx_bytes": 3028881,
+  "ir_bytes": 1563611,
+  "verification": {
+    "device": "CPU",
+    "samples": 32,
+    "text_agreement": 0.96875,
+    "torch_cer": 0.596252129471891,
+    "openvino_cer": 0.5945485519591142,
+    "torch_exact": 0.0,
+    "openvino_exact": 0.0,
+    "max_abs_logprob_diff": 0.11741352081298828,
+    "mean_abs_logprob_diff": 0.0022589082951131076,
+    "mismatches": [
+      {
+        "reference": "বগুড়া-ক ১১-১১২৩",
+        "torch": "পাা-গ ১১-১০১১",
+        "openvino": "পাা-গ ১১-১০১২"
+      }
+    ]
+  },
+  "benchmarks": []
+}

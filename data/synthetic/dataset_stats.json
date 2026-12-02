@@ -1,0 +1,33 @@
+{
+  "seed": 1337,
+  "val_ratio": 0.15,
+  "real_ratio": 0.65,
+  "synthetic_identities": 2500,
+  "real_candidates": 2645,
+  "real_used": 2645,
+  "images": {
+    "train": 4333,
+    "val": 812,
+    "synthetic_train": 2106,
+    "synthetic_val": 394,
+    "real_train": 2227,
+    "real_val": 418
+  },
+  "charset_size": 137,
+  "num_classes": 138,
+  "charset_path": "/home/faysal/Documents/Projects/bangla-plate-trainer-ov/data/synthetic/charset.txt",
+  "images_dir": "/home/faysal/Documents/Projects/bangla-plate-trainer-ov/data/synthetic/images",
+  "manifests": {
+    "train": "/home/faysal/Documents/Projects/bangla-plate-trainer-ov/data/synthetic/train.csv",
+    "val": "/home/faysal/Documents/Projects/bangla-plate-trainer-ov/data/synthetic/val.csv"
+  },
+  "synthetic_identities_by_split": {
+    "train": 2106,
+    "val": 394
+  },
+  "real_identities_by_split": {
+    "train": 2227,
+    "val": 418
+  },
+  "leak_check": "passed"
+}

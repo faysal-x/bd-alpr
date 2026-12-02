@@ -1,0 +1,243 @@
+# Configuration for realtime-lowres-ocr
+
+# Folder batch mode (the default): every image in input_dir is read and the
+# results are written to output_dir/number_plates.csv
+paths:
+  input_dir: plates
+  output_dir: results
+  save_annotated: false
+  # Write a print-ready result card JPG per image under output_dir/cards/
+  # (same switch as ``main.py --save-card``).
+  save_card: false
+  # Result cards are written here as <name>_result.jpg, both by main.py (one
+  # per processed image or --source image) and by the web app.
+  outputs_dir: outputs
+
+# ROI (Region of Interest) in pixels: [x, y, width, height]
+# Set to null to process the full frame
+roi: null
+
+# Stage 1: vehicle detection (YOLO ONNX, onnxruntime; no PyTorch needed)
+car_detection:
+  enabled: true
+  model_path: models/car_det/yolo11n.onnx
+  input_size: 640
+  conf_threshold: 0.25
+  iou_threshold: 0.45
+  # Only the N most confident vehicles per image are searched
+  max_cars: 5
+  # COCO class ids: 2 car, 3 motorcycle, 5 bus, 7 truck
+  classes: [2, 3, 5, 7]
+
+# Stage 2: license-plate localisation inside each vehicle crop
+plate:
+  # Trained plate detector (YOLO11s on Bangla plates, exported as ONNX by
+  # notebooks/train_bangla_plate_detector_colab.ipynb). When this file exists
+  # it locates the plate and PP-OCR text lines are no longer consulted; when it
+  # is missing the previous text-box heuristic stays in charge.
+  model_path: models/plate_det/plate_det.onnx
+  model_input_size: 768   # must match the imgsz used at export
+  model_conf: 0.25
+  model_iou: 0.45
+  # The trained detector boxes the whole plate, both printed lines included;
+  # the PP-OCR text line hugs one row, which is the framing the recognisers
+  # were trained on. The text line is read first; when that reading scores
+  # below this, the detector box is read as a second opinion and the better
+  # one is kept. Measured on plates/: the text line read "১৩-৩৫৭৬" where the
+  # detector box read "৩-৫৬৭৮", and "১২-১২১২" where it read "০ ইউ" - but the
+  # trained detector also finds plates PP-OCR sees no line in at all, so both
+  # framings are needed.
+  second_look_below: 0.6
+  # Read the whole plate as one object. The trained detector boxes both
+  # printed lines; that box is widened to the plate border, rectified (a
+  # four-point perspective warp when the plate is a clear quadrilateral, a
+  # small deskew otherwise), enhanced once and upscaled to
+  # whole_crop_target_height, then the printed rows are split and read.
+  # KEPT OFF BY DEFAULT because it measured worse: on plates/ the rectified
+  # crops are visually correct (both rows, straightened) but the line models
+  # are trained on tight single-line strips, so switching the reader over to
+  # them read g.jpg as "ঢাকা মেট্রো-গ" instead of "ঢাকা মেট্রো-এ" (0.88), h.jpg
+  # as "৩৪-৮৯২", and b.jpg's number as "১১-১২৬৫" instead of "১১-১২৩৪".
+  # Turn it on with the whole-plate debug view (src/processing/plate_crop.py),
+  # not as a drop-in replacement for the line crop, until a two-row model is
+  # trained.
+  whole_plate_crop: false
+  whole_crop_target_height: 96
+  # --- PP-OCR text-box fallback (used only without the model above) ---
+  # Enlarge the vehicle crop before text detection (small plates)
+  upscale: 2.0
+  # Plates are wide and short: width/height must fall in this range
+  min_aspect: 1.8
+  max_aspect: 8.0
+  min_height: 8
+  # Plate must be at least this fraction of the vehicle width
+  min_width_ratio: 0.12
+  # ...and no taller than this fraction of the vehicle height
+  max_height_ratio: 0.45
+  # Padding around the plate crop. Keep small: extra context adds glyphs
+  # (measured: 0.08 read "粤之C839澳", 0.03 reads "粤ZC839澳").
+  padding: 0.03
+
+# Trained Bangla text-line recognizer (CTC-CRNN). Built by
+# tools/export_text_strips.py + notebooks/train_bangla_plate_recognizer_colab.ipynb.
+# When the model is present it reads the plate line and Tesseract is only used
+# for the header and as the fallback; when it is missing nothing changes.
+plate_rec:
+  enabled: true
+  # Active model: trained on the LPDB-A photo strips. Measured on 556 held-out
+  # real-photo strips: CER 16.6%, exact 59.9%.
+  model_path: models/plate_rec/plate_rec.onnx
+  charset_path: models/plate_rec/charset.txt
+  # Alternative model, trained on the Kaggle character-recognition dataset and
+  # kept in models/plate_rec/kaggle/. It is a specialist for clean, tightly
+  # cropped rows: on 611 held-out crops of that dataset it scores CER 3.7% /
+  # exact 80.5% against this model's 12.6% / 40.8%, but on the real-photo
+  # strips above it drops to CER 45.6% / exact 28.6% (only 36 classes, so it
+  # cannot even print স, ি, ং). Point model_path/charset_path at
+  # models/plate_rec/kaggle/plate_rec.onnx and .../kaggle/charset.txt to use
+  # it instead.
+  # Must match the geometry the notebook trained with
+  input_height: 32
+  max_width: 320
+  # Reject readings the model is unsure about (0.0 = accept everything).
+  # Measured on the 556 held-out strips: correct readings score p25 0.86,
+  # wrong ones median 0.61, so 0.6 keeps 331/333 correct readings while
+  # dropping about half of the wrong ones. A rejected reading falls back to
+  # Tesseract exactly as before.
+  min_confidence: 0.6
+  # Read the header line against the spellings BRTA prints (64 districts plus
+  # the short forms plates use, with/without মেট্রো, every series letter)
+  # instead of letting the character model free-run. On the 283 held-out
+  # header strips this lifts exact header reads from 31.8% to 58.0% (CER
+  # 28.2% -> 20.9%) and holds up under downscaling. Below the confidence, the
+  # strip goes to Tesseract exactly as before.
+  header_lexicon: true
+  # On the same 283 held-out strips, Tesseract alone reads 113 headers (18.7%
+  # exact); the lexicon model takes the strip when its confidence clears this,
+  # and Tesseract reads the rest, for 162 headers and 33.6% exact. At 0.85 the
+  # readings it does take are 72% exact; lower it to 0.7 to read 21 more
+  # headers (36.4% exact overall) at the cost of more wrong ones.
+  header_min_confidence: 0.85
+
+# Bangla (Bengali) plates. PaddleOCR has no Bengali model, so Tesseract
+# `ben+eng` reads the plate crop; it is unpacked locally in vendor/tess,
+# so no system install or root access is needed.
+bangla:
+  enabled: true
+  # auto   = run Tesseract only when the English read is missing/weak (default:
+  #          fast, and cannot override a confident Latin read)
+  # always = run Tesseract on every plate too
+  # off    = English only
+  mode: auto
+  auto_below: 0.85
+  binary: vendor/tess/usr/bin/tesseract
+  tessdata: vendor/tess/usr/share/tesseract/tessdata
+  lib_dir: vendor/tess/usr/lib64
+  # ben+eng reads a plate carrying both scripts in one pass
+  lang: ben+eng
+  psm: 7
+  # Tesseract wants taller text than PP-OCR; 128 px works well on plates
+  upscale_height: 128
+  # Huge photos are downscaled to this long side first (page layout breaks up
+  # into nonsense lines on a 24 MP frame)
+  max_side: 1600
+  binarize: true
+  min_confidence: 0.15
+  # BRTA plates carry two printed lines: the Bangla city / class line on top
+  # ("ঢাকা মেট্রো-গ") and the number below ("৩১-৯৯৫৭"). Read the top line too
+  # and report both together; a single-line plate is unaffected.
+  top_line: true
+  # A header read below this confidence is still reported (with its number),
+  # but marked in `low_confidence_lines` so a weak top line is never mistaken
+  # for a clean two-line read. Tesseract scores these small header strips
+  # around 0.5-0.6 (a genuine plate crop is accepted at 0.45 in read_region),
+  # so the floor is set where that convention already is; the CTC+lexicon path
+  # is gated much higher by header_min_confidence above.
+  top_min_confidence: 0.45
+  # Never present a number-only read as a complete plate: `has_top_line` and
+  # `low_confidence_lines` are reported with every reading. Set this to a
+  # placeholder (e.g. "—") to print it in place of a header that was not read;
+  # empty keeps the number on its own.
+  missing_top_line: ""
+  # Log every decoded line for each plate: raw CTC text, confidence, crop size
+  # and the top-to-bottom order of the segmented lines.
+  debug_lines: false
+
+# Text detection settings
+detection:
+  lang: en
+  # Model: PP-OCRv5_mobile_det (fast) or PP-OCRv6_medium_det (slower, more accurate)
+  model_name: PP-OCRv5_mobile_det
+  det_score_thresh: 0.5
+  # Run detection every N frames and reuse boxes in between. 1 = every frame.
+  every_n_frames: 1
+  # Long side the frame is resized to before detection. Raise to 1280-1600
+  # to recover small glyphs in a high-resolution frame (costs detection time).
+  limit_side_len: 960
+  # Detector box threshold and polygon expansion (unclip) ratio.
+  det_box_thresh: 0.5
+  unclip_ratio: 1.5
+  # Pre-upscale the frame before detection, e.g. 2.0 for 320x240 input.
+  upscale: 1.0
+
+# Super-resolution / enhancement
+enhancement:
+  # Crops shorter than this get neural super-resolution. Measured on a
+  # 320x240 q20 frame: 24 gave "NKL=0912", 48 gave "KL-0912" (0.99).
+  low_res_height_threshold: 48
+  # Super-resolution model path (relative to project root)
+  sr_model_path: "models/super_res/FSRCNN_x3.pb"
+  sr_scale: 3
+  clahe_clip_limit: 2.0
+  clahe_tile_grid_size: [8, 8]
+  unsharp_sigma: 1.0
+  unsharp_amount: 1.5
+
+# Recognition settings
+recognition:
+  # Minimum OCR confidence to accept a prediction
+  confidence_threshold: 0.75
+  lang: en
+  # Model: PP-OCRv5_mobile_rec (fast) or PP-OCRv6_medium_rec (slower, more accurate)
+  model_name: PP-OCRv5_mobile_rec
+  # Try super-res and sharpened-bicubic variants, keep the best confidence.
+  try_multiple_variants: true
+
+# Temporal voting / tracking
+tracking:
+  # IoU threshold for matching boxes across frames
+  iou_threshold: 0.5
+  # Number of frames for rolling majority vote
+  vote_buffer_size: 10
+  # Frames after which an unseen track is expired
+  max_age: 5
+
+# Inference engine: "onnxruntime" or "paddle" (null = paddle default).
+# ONNX Runtime measured ~2x faster for detection and ~6x for recognition on CPU.
+engine: onnxruntime
+
+# Hardware
+use_gpu: false
+# oneDNN acceleration. Leave off on Paddle 3.3 + CPU, where some PP-OCR
+# models raise "ConvertPirAttribute2RuntimeAttribute not support".
+use_mkldnn: false
+
+# Live-stream logging (only used with --source 0 / video / RTSP)
+results:
+  csv_path: results/ocr_results.csv
+  # Frames a reading must persist (majority vote) before it is written.
+  # Higher = fewer wrong rows, slower to appear.
+  min_votes: 3
+  # Re-write unchanged text only after this many seconds (0 = write once).
+  repeat_after_s: 30
+  # Ignore readings shorter than this. 2-3 drops single-character noise.
+  min_chars: 1
+
+# Visualization
+visualization:
+  show_boxes: true
+  show_text: true
+  box_color: [0, 255, 0]   # BGR
+  text_color: [0, 255, 0]  # BGR
+  font_scale: 0.6
+  thickness: 2

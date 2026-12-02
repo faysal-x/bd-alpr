@@ -1,0 +1,419 @@
+image_path,text,script,format_kind,base_id,source,split
+data/raw_real/lpdb_a/1301.jpg,নরসিংদী-প ৩৪-৫৬৭৮,bangla,real,real-002f982d6d48afc6,real,val
+data/raw_real/lpdb_a/622.jpg,যশোর-খ ৩৪-৫৬৭৮,bangla,real,real-004c573394eeeeed,real,val
+data/raw_real/lpdb_a/121.jpeg,টাঙ্গাইল-ঠ ১১-৩০৭১,bangla,real,real-013c6f4f866494ac,real,val
+data/raw_real/lpdb_a/621.jpg,যশোর-খ ৫৬-৭৮০১,bangla,real,real-014052ef0e783175,real,val
+data/raw_real/lpdb_a/1147.jpg,কুড়িগ্রাম-থ ২৪-৬৮০১,bangla,real,real-018fe9a1c50c4a61,real,val
+data/raw_real/lpdb_a/2014.jpg,চট্ট মেট্রো-জ ০২-২৬৪০,bangla,real,real-0270a809dccd0e39,real,val
+data/raw_real/lpdb_a/241.jpg,ঢাকা মেট্রো-ঢ ৩৪-০৭৮৮,bangla,real,real-03c822e149a39ea7,real,val
+data/raw_real/lpdb_a/200.jpeg,নাটোর-গ ১৩-২৩৪৬,bangla,real,real-03df050666e91d2c,real,val
+data/raw_real/lpdb_a/2051.jpg,চট্ট মেট্রো-ঢ ১৩-৩৫৫১,bangla,real,real-04fee229eb478891,real,val
+data/raw_real/lpdb_a/1302.jpg,নরসিংদী-প ৩৪-৫৬৭৮,bangla,real,real-053e7b232de51dcd,real,val
+data/raw_real/lpdb_a/2240.jpg,রংপুর-গ ৪১-৪৪৯২,bangla,real,real-05b6604e2ec8dbfe,real,val
+data/raw_real/lpdb_a/1140.jpg,কিশোরগঞ্জ-ঠ ৩৪-৫৬৭৮,bangla,real,real-065bddb1e6d9a22d,real,val
+data/raw_real/lpdb_a/1734.jpg,ঠাকুরগাঁও-ঠ ৯১-০২১৯,bangla,real,real-074eae159bb0e986,real,val
+data/raw_real/lpdb_a/165.jpeg,বগুড়া-ক ১১-১১২৩,bangla,real,real-075593d3b18ce337,real,val
+data/raw_real/lpdb_a/769.jpg,নোয়াখালী-গ ১২-২৬৫৭,bangla,real,real-07c94a8c12a0198b,real,val
+data/raw_real/lpdb_a/2533.jpg,কক্সবাজার-ক ১১-৬২৮৫,bangla,real,real-087f3ef161c2cd52,real,val
+data/raw_real/lpdb_a/1769.jpg,চট্ট মেট্রো-ক ১৬-৪২৩১,bangla,real,real-0a7a009ba7adc369,real,val
+data/raw_real/lpdb_a/1684.jpg,লক্ষ্মীপুর-ক ১১-৪৫২৯,bangla,real,real-0b37362f5bd98f65,real,val
+data/raw_real/lpdb_a/853.jpg,বাগেরহাট-ড ৯০-১২৩৪,bangla,real,real-0bbfa19fc1a0a9e0,real,val
+data/raw_real/lpdb_a/692.jpg,পঞ্চগড়-গ ১২-৩৪৫৬,bangla,real,real-0c263275804aeec0,real,val
+data/raw_real/lpdb_a/1725.jpg,সিরাজগঞ্জ-হ ৭৮-৯০১২,bangla,real,real-0c51f745033faf6e,real,val
+data/raw_real/lpdb_a/800.jpg,পাবনা-গ ৫৫-৮৬১২,bangla,real,real-0d2ce65796fb1901,real,val
+data/raw_real/lpdb_a/1720.jpg,সিরাজগঞ্জ-হ ০১-৩৪৫৬,bangla,real,real-0d3dc6be3f341d54,real,val
+data/raw_real/lpdb_a/292.jpg,চট্ট মেট্রো-ঢ ১২-৪১০৫,bangla,real,real-105495acbea8c326,real,val
+data/raw_real/lpdb_a/729.jpg,রাজ মেট্রো-ভ ২৩-৪৫৬৭,bangla,real,real-10d53e3b77fb923f,real,val
+data/raw_real/lpdb_a/1057.jpg,টাঙ্গাইল-ঝ ৯১-০২১৯,bangla,real,real-10d82ef0c47f968f,real,val
+data/raw_real/lpdb_a/1816.jpg,রাজশাহী-ক ১১-২৭৫২,bangla,real,real-119ff3d86afce913,real,val
+data/raw_real/lpdb_a/2592.jpg,ঢাকা মেট্রো-ঢ ২৩-৭৩৯৩,bangla,real,real-12227c1e506d457c,real,val
+data/raw_real/lpdb_a/511.jpg,চাঁদপুর-ট ৩৪-৫৬৭৮,bangla,real,real-1349c16f01105b61,real,val
+data/raw_real/lpdb_a/239.jpg,চট্ট মেট্রো-এ ১১-১১০১,bangla,real,real-1363264d886f098e,real,val
+data/raw_real/lpdb_a/1988.jpg,চট্ট মেট্রো-ছ ০২-০০০৬,bangla,real,real-14ef59f743ebb492,real,val
+data/raw_real/lpdb_a/992.jpg,গাজীপুর-গ ১১-৪১৪০,bangla,real,real-15fcf7b1375166b7,real,val
+data/raw_real/lpdb_a/877.jpg,রাজবাড়ী-ক ১১-০৬০৫,bangla,real,real-17feedb28d9d0f4d,real,val
+data/raw_real/lpdb_a/2034.jpg,ঢাকা মেট্রো-এ ১৫-৫২৭৬,bangla,real,real-1998d06e09ca6ac6,real,val
+data/raw_real/lpdb_a/805.jpg,পটুয়াখালী-গ ১২-০৯৫৫,bangla,real,real-1a356bf06879f937,real,val
+data/raw_real/lpdb_a/426.jpg,ভোলা-শ ৫৬-৭৮৯০,bangla,real,real-1c8e070136d5240f,real,val
+data/raw_real/lpdb_a/1048.jpg,সিলেট-খ ৭৮-৯০১২,bangla,real,real-1d78edfa8f0ac4b6,real,val
+data/raw_real/lpdb_a/2140.jpg,ঢাকা মেট্রো-ঢ ২৫-৮৬২১,bangla,real,real-1d8a899fe54ff61b,real,val
+data/raw_real/lpdb_a/1021.jpg,হবিগঞ্জ-ক ১১-২০৩৪,bangla,real,real-1eaafc370b5a7b91,real,val
+data/raw_real/lpdb_a/1204.jpg,মাদারীপুর-চ ২৩-১২৫৬,bangla,real,real-2016b30ac6d36a4c,real,val
+data/raw_real/lpdb_a/2048.jpg,মেট্রো ঢাকা-ঢ ৯৭-৪১১১,bangla,real,real-20ed6369dce7fb64,real,val
+data/raw_real/lpdb_a/48.jpeg,পাবনা-ট ১১-০০৫৫,bangla,real,real-21c113368ef2061b,real,val
+data/raw_real/lpdb_a/1616.jpg,ঠাকুরগাঁও-গ ২৪-১৭২১,bangla,real,real-22164a7e2bc97bc8,real,val
+data/raw_real/lpdb_a/1452.jpg,মৌলভীবাজার-ক ১১-২৮৫১,bangla,real,real-222033376c2e0357,real,val
+data/raw_real/lpdb_a/1857.jpg,ঢাকা মেট্রো-প ১৩-৬৪১১,bangla,real,real-226877432c7642b4,real,val
+data/raw_real/lpdb_a/2571.jpg,ঢাকা মেট্রো-ভ ৫৩-৬২৩৩,bangla,real,real-23ddfe0a469ca1c6,real,val
+data/raw_real/lpdb_a/2131.jpg,ঢাকা মেট্রো-ঢ ১২-৭৩৩৩,bangla,real,real-242df4b35e28a8c7,real,val
+data/raw_real/lpdb_a/135.jpg,নারায়ণগঞ্জ-চ ১১-০২৪৮,bangla,real,real-2502feec00f8aafc,real,val
+data/raw_real/lpdb_a/125.jpeg,ঢাকা মেট্রো-ঠ ১১-৬৫০৩,bangla,real,real-2513a5892a9e4656,real,val
+data/raw_real/lpdb_a/1915.jpg,ঢাকা মেট্রো-ঢ ১৩-৪৩৮৩,bangla,real,real-2534e663350f1e24,real,val
+data/raw_real/lpdb_a/1693.jpg,শরীয়তপুর-চ ১১-৯১২৮,bangla,real,real-2601743bc154856b,real,val
+data/raw_real/lpdb_a/10.jpeg,ময়মনসিংহ-ক ১১-৭৪৮১,bangla,real,real-27e37db7198c2714,real,val
+data/raw_real/lpdb_a/1846.jpg,ঢাকা মেট্রো-এ ১১-৭৩৩৯,bangla,real,real-287c4108ad98dbbb,real,val
+data/raw_real/lpdb_a/275.jpg,ঢাকা মেট্রো-ঝ ১২-২৯২৯,bangla,real,real-28a0320c0313a1f4,real,val
+data/raw_real/lpdb_a/921.jpg,সিলেট মেট্রো-ক ১১-১১১৮,bangla,real,real-2a58c369cffcbab3,real,val
+data/raw_real/lpdb_a/679.jpg,পাবনা-ঘ ৭৮-৯০১২,bangla,real,real-2a702ffa90308b97,real,val
+data/raw_real/lpdb_a/974.jpg,ফেনী-গ ১২-৪৯৮৩,bangla,real,real-2a8528ea05f8e79a,real,val
+data/raw_real/lpdb_a/2545.jpg,গোপালগঞ্জ-ক ১১-২৫২২,bangla,real,real-2bc241042a2dd294,real,val
+data/raw_real/lpdb_a/421.jpg,চট্টগ্রাম-ঠ ৫৬-৭৮৯০,bangla,real,real-2c272b457a59ea12,real,val
+data/raw_real/lpdb_a/1714.jpg,শেরপুর-ক ১২-৩৪৫৬,bangla,real,real-2cb935c65c165066,real,val
+data/raw_real/lpdb_a/2229.jpg,ঢাকা মেট্রো-ছ ১৪-১৩৮৬,bangla,real,real-2cd7192f9f66187c,real,val
+data/raw_real/lpdb_a/1978.jpg,ঢাকা মেট্রো-ল ১৭-৮৬২৪,bangla,real,real-2cf625b54ff42b7f,real,val
+data/raw_real/lpdb_a/1889.jpg,ঢাকা মেট্রো-ঢ ৩২-৩৭৯৮,bangla,real,real-2d12057eb8f4c373,real,val
+data/raw_real/lpdb_a/2380.jpg,ঢাকা মেট্রো-এ ১৩-০০৮৮,bangla,real,real-2d6e3e3c70884f3e,real,val
+data/raw_real/lpdb_a/1272.jpg,ময়মনসিংহ-ট ২৩-১২৫৬,bangla,real,real-2dc581cd70f83f77,real,val
+data/raw_real/lpdb_a/466.jpg,কক্সবাজার-ব ৭৮-৯০১০,bangla,real,real-2e5b7d0ece74976e,real,val
+data/raw_real/lpdb_a/1848.jpg,ঢাকা মেট্রো-ঢ ৩৩-৫৮০৭,bangla,real,real-2e9350169c7f9e6f,real,val
+data/raw_real/lpdb_a/976.jpg,ফেনী-গ ৭১-৫১২০,bangla,real,real-2e9e30cca31419f8,real,val
+data/raw_real/lpdb_a/1402.jpg,ঝালকাঠি-ক ১১-০৩৯৮,bangla,real,real-3070a6cef88ff3fc,real,val
+data/raw_real/lpdb_a/897.jpg,রংপুর-গ ১৭-১৭৫৮,bangla,real,real-30a1f6c687f5ac99,real,val
+data/raw_real/lpdb_a/1299.jpg,নারায়ণগঞ্জ-স ৮৯-০১৭৮,bangla,real,real-30dc6ed59fc2f145,real,val
+data/raw_real/lpdb_a/2171.jpg,ঢাকা মেট্রো-ঢ ২৭-৯০৬০,bangla,real,real-30eefb17ebbaf864,real,val
+data/raw_real/lpdb_a/1221.jpg,মানিকগঞ্জ-দ ২৪-৬৮০১,bangla,real,real-320eebf0789ae4fe,real,val
+data/raw_real/lpdb_a/1268.jpg,ময়মনসিংহ-ট ৭৮-৯০১২,bangla,real,real-320fb846b10ea406,real,val
+data/raw_real/lpdb_a/1923.jpg,খুলনা মেট্রো-গ ১৩-৬৪৬২,bangla,real,real-32a1ffad834498ca,real,val
+data/raw_real/lpdb_a/2508.jpg,রংপুর-গ ১৫-৭৩২৭,bangla,real,real-332721e6e5ec7828,real,val
+data/raw_real/lpdb_a/1505.jpg,নরসিংদী-গ ১১-৫১৫৬,bangla,real,real-33ca902f15a065a6,real,val
+data/raw_real/lpdb_a/1930.jpg,বগুড়া-স ১১-০৫৪২,bangla,real,real-344b94e6c3448927,real,val
+data/raw_real/lpdb_a/342.jpg,ঢাকা মেট্রো-ঢ ৩৩-৭৫১১,bangla,real,real-3490ec9fe10f75b8,real,val
+data/raw_real/lpdb_a/2057.jpg,ঢাকা মেট্রো-ভ ১১-৮১৪৪,bangla,real,real-34a113a27adb95b3,real,val
+data/raw_real/lpdb_a/1267.jpg,ময়মনসিংহ-ট ৯০-১২৩৪,bangla,real,real-36cc14184b89b097,real,val
+data/raw_real/lpdb_a/1771.jpg,চট্ট মেট্রো-ক ১৩-৯১১৪,bangla,real,real-36cd92175c187f90,real,val
+data/raw_real/lpdb_a/291.jpg,ঢাকা মেট্রো-ঢ ৩১-৫৪০৪,bangla,real,real-37400c602728a5c9,real,val
+data/raw_real/lpdb_a/818.jpg,পটুয়াখালী-গ ১১-৪৭৫০,bangla,real,real-37ff95e0e4cc3023,real,val
+data/raw_real/lpdb_a/344.jpg,ঢাকা মেট্রো-ঢ ২১-৮৭৯৮,bangla,real,real-386a3b880591f8d5,real,val
+data/raw_real/lpdb_a/2487.jpg,নাটোর-ক ১১-১৭৬০,bangla,real,real-392b0f9b80c15858,real,val
+data/raw_real/lpdb_a/2341.jpg,ঢাকা মেট্রো-ঢ ৮৩-৭৭৭০,bangla,real,real-39742690a69bbe1c,real,val
+data/raw_real/lpdb_a/397.jpg,ব্রাহ্মণবাড়িয়া-স ৫৬-৭৮৯০,bangla,real,real-397c7c7b7dad83cd,real,val
+data/raw_real/lpdb_a/1034.jpg,জামালপুর-ক ১১-৪০৬৩,bangla,real,real-39d4d889315bf6cf,real,val
+data/raw_real/lpdb_a/1605.jpg,৬২-১১০৭,bangla,real,real-3b0320b4a8c73243,real,val
+data/raw_real/lpdb_a/1080.jpg,ঝিনাইদহ-ম ২৩-৪৫৬৭,bangla,real,real-3c5790ffba4255ea,real,val
+data/raw_real/lpdb_a/2658.jpg,চট্ট মেট্রো-আ ০০-০১২৯,bangla,real,real-3e69310654ab8493,real,val
+data/raw_real/lpdb_a/81.jpg,ঢাকা মেট্রো-স ১৮-৭৯৭৪,bangla,real,real-4001b029ee457235,real,val
+data/raw_real/lpdb_a/502.jpg,কুমিল্লা-ভ ৮৯-০১২৩,bangla,real,real-405b8165ceaf4d22,real,val
+data/raw_real/lpdb_a/1403.jpg,ঝালকাঠি-ল ৪৬-৮২০১,bangla,real,real-417d42d61d890f54,real,val
+data/raw_real/lpdb_a/2247.jpg,ঢাকা মেট্রো-থ ১৪-৩০৪০,bangla,real,real-41c1907cc8d74fc1,real,val
+data/raw_real/lpdb_a/1457.jpg,ঝালকাঠি-ক ১১-০৪৩১,bangla,real,real-426bcfb1dbce701d,real,val
+data/raw_real/lpdb_a/118.jpeg,টাঙ্গাইল-ঠ ১১-১৪০১,bangla,real,real-42ffaa8375642154,real,val
+data/raw_real/lpdb_a/504.jpg,বগুড়া-ট ৫৬-৭৮৯০,bangla,real,real-4302fe4d8d5ea58d,real,val
+data/raw_real/lpdb_a/1633.jpg,খাগড়াছড়ি-গ ১১-৬৯৫৯,bangla,real,real-43226e8fa50b6617,real,val
+data/raw_real/lpdb_a/944.jpg,সিলেট মেট্রো-ক ১১-০০২৩,bangla,real,real-44090e6ed21378cb,real,val
+data/raw_real/lpdb_a/1184.jpg,লালমনিরহাট-ব ৩৪-৫৬৭৮,bangla,real,real-44a4f2bd152f7419,real,val
+data/raw_real/lpdb_a/1758.jpg,চট্ট মেট্রো-গ ১১-০০৬৯,bangla,real,real-453aa009bc7ff0fd,real,val
+data/raw_real/lpdb_a/2480.jpg,ঢাকা মেট্রো-গ ৩৬-২৭০৫,bangla,real,real-4549b89f39aed0c1,real,val
+data/raw_real/lpdb_a/1927.jpg,বগুড়া-স ১১-০৫৪২,bangla,real,real-45890eda90cfcbc0,real,val
+data/raw_real/lpdb_a/31.jpeg,ঝালকাঠি-স ১১-০০৪৫,bangla,real,real-45987784cd178811,real,val
+data/raw_real/lpdb_a/591.jpg,গোপালগঞ্জ-ঘ ২৪-৬৮০১,bangla,real,real-46021688342593a5,real,val
+data/raw_real/lpdb_a/1456.jpg,মৌলভীবাজার-গ ১২-৪৪৫৩,bangla,real,real-46040ece4757692b,real,val
+data/raw_real/lpdb_a/2056.jpg,ঢাকা মেট্রো-ঢ ৩৯-৪৯৪৮,bangla,real,real-4670602756fea50c,real,val
+data/raw_real/lpdb_a/2425.jpg,ঢাকা মেট্রো-এ ১৭-৩২৩৩,bangla,real,real-46d99c9ff694b127,real,val
+data/raw_real/lpdb_a/2301.jpg,ঢাকা মেট্রো-ভ ১৬-২৪০৮,bangla,real,real-479c2838f1309dc8,real,val
+data/raw_real/lpdb_a/1980.jpg,বরিশাল মেট্রো-ক ১১-২৫৪২,bangla,real,real-47b637ebfe9753ed,real,val
+data/raw_real/lpdb_a/178.jpeg,জামালপুর-গ ১১-৩০২০,bangla,real,real-4a5ad7702427881a,real,val
+data/raw_real/lpdb_a/2304.jpg,ঢাকা মেট্রো-হ ১১-১৩৩৬,bangla,real,real-4c6f1f1b03de0d62,real,val
+data/raw_real/lpdb_a/1520.jpg,নাটোর-গ ১৩-৬৪৫৬,bangla,real,real-4c8654926e9b2450,real,val
+data/raw_real/lpdb_a/583.jpg,গাজীপুর-ক ৭৮-৯০১০,bangla,real,real-4cf4cf1d894dd624,real,val
+data/raw_real/lpdb_a/432.jpg,চট্টগ্রাম-ঠ ৭৮-৯০১২,bangla,real,real-4d51dff9b3aeea67,real,val
+data/raw_real/lpdb_a/668.jpg,নবাবগঞ্জ-ছ ৫৬-৭৮৯০,bangla,real,real-4dcebb15c13c35b2,real,val
+data/raw_real/lpdb_a/1176.jpg,লক্ষ্মীপুর-আ ৩৪-৫৬৭৮,bangla,real,real-4dd75622159dc38e,real,val
+data/raw_real/lpdb_a/1340.jpg,নড়াইল-শ ৭৮-৯০১২,bangla,real,real-4ffb796e07799ab7,real,val
+data/raw_real/lpdb_a/1676.jpg,কিশোরগঞ্জ-ক ১১-৫০৬১,bangla,real,real-5167b0f8c35c781b,real,val
+data/raw_real/lpdb_a/1446.jpg,মৌলভীবাজার-গ ১২-২৪৬২,bangla,real,real-5202b2a76646ce22,real,val
+data/raw_real/lpdb_a/174.jpeg,ঝিনাইদহ-ক ১২-১১৯১,bangla,real,real-5225515c0ef2e817,real,val
+data/raw_real/lpdb_a/18.jpeg,খাগড়াছড়ি-দ ০২-০২৩১,bangla,real,real-536f3edabb58357d,real,val
+data/raw_real/lpdb_a/1406.jpg,লক্ষ্মীপুর-গ ১২-০৬১৭,bangla,real,real-537ff4394634b8db,real,val
+data/raw_real/lpdb_a/1129.jpg,খুলনা-স ৩৪-৫৬৭৮,bangla,real,real-5427750e4a467714,real,val
+data/raw_real/lpdb_a/2203.jpg,ঢাকা মেট্রো-ঢ ১৫-০০৫৫,bangla,real,real-55a6f04eea820054,real,val
+data/raw_real/lpdb_a/790.jpg,পাবনা-ক ০৪-৪১১২,bangla,real,real-565b48cf0e9a8e9d,real,val
+data/raw_real/lpdb_a/570.jpg,ফেনী-ঢ ৩৪-৫৬৭৮,bangla,real,real-565bb4e564af09d3,real,val
+data/raw_real/lpdb_a/505.jpg,চুয়াডাঙ্গা-আ ১২-৩৪৫৬,bangla,real,real-56e2f89adcfe49bd,real,val
+data/raw_real/lpdb_a/51.jpeg,ময়মনসিংহ-ক ১১-৬৫১৭,bangla,real,real-58a1102ae6ae39e2,real,val
+data/raw_real/lpdb_a/2430.jpg,ঢাকা মেট্রো-ক ৪৬-২৫৪৭,bangla,real,real-590113bc3653bf21,real,val
+data/raw_real/lpdb_a/1389.jpg,সাতক্ষীরা-খ ১২-৩৪৫৬,bangla,real,real-591680ff9a359430,real,val
+data/raw_real/lpdb_a/87.jpeg,বরিশাল-ক ১১-৫৯৬১,bangla,real,real-595cf611204241ee,real,val
+data/raw_real/lpdb_a/713.jpg,পটুয়াখালী-এ ৩৪-৭৮৯০,bangla,real,real-5af2477131a35e30,real,val
+data/raw_real/lpdb_a/2227.jpg,ঢাকা মেট্রো-এ ১৮-৮৫৩৫,bangla,real,real-5b63fdee49f03050,real,val
+data/raw_real/lpdb_a/1982.jpg,সিরাজগঞ্জ-ল ০০-২৮১১,bangla,real,real-5ccedccbfeeddf8c,real,val
+data/raw_real/lpdb_a/610.jpg,জামালপুর-জ ৫৬-৭৮০১,bangla,real,real-5dd0408f99dbe595,real,val
+data/raw_real/lpdb_a/960.jpg,টাঙ্গাইল-ক ১১-৫১২৮,bangla,real,real-5ddf69951dc55bbd,real,val
+data/raw_real/lpdb_a/1780.jpg,চট্ট মেট্রো-ঢ ১১-৬৫২৫,bangla,real,real-5e8673c08fcbb338,real,val
+data/raw_real/lpdb_a/535.jpg,দিনাজপুর-ড ১২-৩৪৫৬,bangla,real,real-5edecd10b183b864,real,val
+data/raw_real/lpdb_a/1577.jpg,ঝিনাইদহ-ক ১১-৫০৮২,bangla,real,real-5f68e97fadb8f340,real,val
+data/raw_real/lpdb_a/306.jpg,মেট্রো ঢাকা-ব ১১-০১১০,bangla,real,real-601ee5e15c3a6d89,real,val
+data/raw_real/lpdb_a/30.jpeg,ঢাকা মেট্রো-স ১৪-৯১৬৮,bangla,real,real-6128deb7a4a90c6d,real,val
+data/raw_real/lpdb_a/1477.jpg,ময়মনসিংহ-ক ১২-০৭৩৮,bangla,real,real-61c2ab8682a3a46b,real,val
+data/raw_real/lpdb_a/1002.jpg,গোপালগঞ্জ-ক ২১-৩৭৭১,bangla,real,real-6251a80db4f26a65,real,val
+data/raw_real/lpdb_a/2165.jpg,ঢাকা মেট্রো-ভ ১৯-৫৮০৪,bangla,real,real-6299a397e63ba320,real,val
+data/raw_real/lpdb_a/1384.jpg,রাঙ্গামাটি-ছ ২৩-৪৫৬৭,bangla,real,real-62adf80cd7ffe612,real,val
+data/raw_real/lpdb_a/1054.jpg,টাঙ্গাইল-ঝ ৩৪-৫৬৭৮,bangla,real,real-637d771ac954203f,real,val
+data/raw_real/lpdb_a/353.jpg,ঢাকা মেট্রো-ব ১১-১৫৮৪,bangla,real,real-63c3dbdc80ecd952,real,val
+data/raw_real/lpdb_a/701.jpg,পিরোজপুর-ঢ ৩৪-৭৮৯০,bangla,real,real-642bbb7c3a84a483,real,val
+data/raw_real/lpdb_a/1431.jpg,মানিকগঞ্জ-ঠ ১১,bangla,real,real-64bbce0f64e4a4eb,real,val
+data/raw_real/lpdb_a/564.jpg,ফেনী-ঢ ২৩-৪৫৬৭,bangla,real,real-653ff5c6bbbe9ebe,real,val
+data/raw_real/lpdb_a/1226.jpg,মানিকগঞ্জ-দ ১২-৯০১২,bangla,real,real-65429af6c7f24c33,real,val
+data/raw_real/lpdb_a/1492.jpg,নওগাঁ-ক ১১-৪১৯৩,bangla,real,real-65dd74cc313ac127,real,val
+data/raw_real/lpdb_a/917.jpg,সিলেট-গ ১৪-৩৩২২,bangla,real,real-6662e25755df2318,real,val
+data/raw_real/lpdb_a/430.jpg,বান্দরবান-ছ ৫৬-৭৮৯০,bangla,real,real-67be1c0a03d71210,real,val
+data/raw_real/lpdb_a/2013.jpg,সিলেট-ক ১২-২৩৮৪,bangla,real,real-67e3fb204bb0e7e5,real,val
+data/raw_real/lpdb_a/111.jpeg,টাঙ্গাইল-গ ৬৬-১৫২৩,bangla,real,real-68a79620323165b1,real,val
+data/raw_real/lpdb_a/1478.jpg,ময়মনসিংহ-ক ১১-৮০১৯,bangla,real,real-68b05914a750f8df,real,val
+data/raw_real/lpdb_a/2283.jpg,ঢাকা মেট্রো-স ১৫-১৪১৬,bangla,real,real-6910965325980113,real,val
+data/raw_real/lpdb_a/819.jpg,পটুয়াখালী-গ ১১-৪৭৫০,bangla,real,real-6a31eb754d37445c,real,val
+data/raw_real/lpdb_a/1239.jpg,মেহেরপুর-উ ৩৪-৫৬৭৮,bangla,real,real-6a33610b34a7e6e5,real,val
+data/raw_real/lpdb_a/645.jpg,নোয়াখালী-হ ৩৪-৫৬৭৮,bangla,real,real-6aad3e8c58bdf9a0,real,val
+data/raw_real/lpdb_a/706.jpg,পটুয়াখালী-এ ৩৪-৫৬৭৮,bangla,real,real-6b768ad751076a47,real,val
+data/raw_real/lpdb_a/270.jpg,ঢাকা মেট্রো-ঢ ৩৪-৮৫৪০,bangla,real,real-6ba4433d79a9028e,real,val
+data/raw_real/lpdb_a/1309.jpg,নরসিংদী-প ২৩-৪৫৬৭,bangla,real,real-6caf0f3f97cd82f6,real,val
+data/raw_real/lpdb_a/1292.jpg,নারায়ণগঞ্জ-স ২৩-৪৫৬৭,bangla,real,real-6cc9f80575f66440,real,val
+data/raw_real/lpdb_a/25.jpeg,খাগড়াছড়ি-গ ১১-৪৫৮৪,bangla,real,real-6f02da2d38004498,real,val
+data/raw_real/lpdb_a/529.jpg,ঢাকা-চ ৭৮-৯০১০,bangla,real,real-6f08a119429e814e,real,val
+data/raw_real/lpdb_a/1041.jpg,সিলেট-খ ১৯-৫৬৭৮,bangla,real,real-6f2b4ece7337e014,real,val
+data/raw_real/lpdb_a/2040.jpg,ঢাকা মেট্রো-এ ১৫-৫২৭৬,bangla,real,real-6fdc698dd920417c,real,val
+data/raw_real/lpdb_a/95.jpeg,টাঙ্গাইল-ঠ ১১-১৭৬০,bangla,real,real-7096b72b72847331,real,val
+data/raw_real/lpdb_a/1040.jpg,সিলেট-খ ১১-৯১২৮,bangla,real,real-74273ed967da664e,real,val
+data/raw_real/lpdb_a/2649.jpg,কুড়িগ্রাম-গ ১১-৯২২৪,bangla,real,real-75525bff03dfb890,real,val
+data/raw_real/lpdb_a/869.jpg,নীলফামারী-গ ১৩-৭৪৪০,bangla,real,real-763aa3cb22efb988,real,val
+data/raw_real/lpdb_a/2420.jpg,মেট্রো ঢাকা-ঢ ৩১-০০৮০,bangla,real,real-76ce9726e34debcc,real,val
+data/raw_real/lpdb_a/1024.jpg,হবিগঞ্জ-গ ১১-২০৮৯,bangla,real,real-76dc92a97c417071,real,val
+data/raw_real/lpdb_a/1362.jpg,রাজশাহী-স ১২-৩৪৫৬,bangla,real,real-7755e5696dbe6ab7,real,val
+data/raw_real/lpdb_a/1124.jpg,খুলনা মেট্রো-শ ১২-৩৪৫৬,bangla,real,real-77866571a7dc25e0,real,val
+data/raw_real/lpdb_a/1101.jpg,খাগড়াছড়ি-প ৩৪-৫৬৭৮,bangla,real,real-781152904dd29a7a,real,val
+data/raw_real/lpdb_a/956.jpg,টাঙ্গাইল-ক ১১-৯৬৯৩,bangla,real,real-782da0719169247a,real,val
+data/raw_real/lpdb_a/284.jpg,ঢাকা মেট্রো-ব ১১-১৪২৩,bangla,real,real-79c96ceac7f5a67d,real,val
+data/raw_real/lpdb_a/727.jpg,রাজ মেট্রো-ভ ২৩-৪৫৬৭,bangla,real,real-79deeb85aa8f16eb,real,val
+data/raw_real/lpdb_a/2598.jpg,ভোলা-ক ১১-০১৮৩,bangla,real,real-79ef1130c7211f6c,real,val
+data/raw_real/lpdb_a/488.jpg,যশোর-গ ১৪-১৮৫১,bangla,real,real-7b0437c23d88c490,real,val
+data/raw_real/lpdb_a/1642.jpg,খুলনা মেট্রো-ক ১১-৩৪১৫,bangla,real,real-7b314c0e09db74cf,real,val
+data/raw_real/lpdb_a/2204.jpg,ঢাকা মেট্রো-ঢ ২১-১০৭৬,bangla,real,real-7b44024782aad642,real,val
+data/raw_real/lpdb_a/685.jpg,পঞ্চগড়-গ ৩৪-৫৬৭৮,bangla,real,real-7ce72a076ed3c4c9,real,val
+data/raw_real/lpdb_a/2172.jpg,ঢাকা মেট্রো-এ ৫০-৪২১১,bangla,real,real-7d4e88f7563d7b73,real,val
+data/raw_real/lpdb_a/694.jpg,পিরোজপুর-ঢ ৩৪-৫৬৭৮,bangla,real,real-7e2495cfe47006a6,real,val
+data/raw_real/lpdb_a/1423.jpg,মাদারীপুর-ক ২১-১৩৯৭,bangla,real,real-7e364d055c4b6c7f,real,val
+data/raw_real/lpdb_a/1631.jpg,খাগড়াছড়ি-গ ১১-৫৩০৯,bangla,real,real-7e7ed88a5d8ca38f,real,val
+data/raw_real/lpdb_a/711.jpg,পটুয়াখালী-এ ৩৪-৫৬৭৮,bangla,real,real-7f1df79a326b5a74,real,val
+data/raw_real/lpdb_a/908.jpg,সিলেট মেট্রো-গ ৭১-১০৩১,bangla,real,real-80184faa8274f350,real,val
+data/raw_real/lpdb_a/1579.jpg,সুনামগঞ্জ-উ ৩৪-৭৮৯০,bangla,real,real-8106b2fb51ac825c,real,val
+data/raw_real/lpdb_a/1229.jpg,মানিকগঞ্জ-দ ০১-৮৯৯১,bangla,real,real-816de6466bad43b3,real,val
+data/raw_real/lpdb_a/2418.jpg,ঢাকা মেট্রো-ঢ ৩৪-০২৮২,bangla,real,real-818eff491275f948,real,val
+data/raw_real/lpdb_a/1827.jpg,ব্রাহ্মণবাড়িয়া-ক ১১-২০৮১,bangla,real,real-81c728e381597329,real,val
+data/raw_real/lpdb_a/1169.jpg,কুষ্টিয়া-উ ১২-৩৪৮৯,bangla,real,real-81d8721ac7cfbc0f,real,val
+data/raw_real/lpdb_a/1528.jpg,সাতক্ষীরা-ক ১২-২৮৪৩,bangla,real,real-8239c6ae467fdd9e,real,val
+data/raw_real/lpdb_a/699.jpg,পিরোজপুর-ঢ ৩৪-৫৬৭৮,bangla,real,real-84590f348d7df81a,real,val
+data/raw_real/lpdb_a/283.jpg,ঢাকা মেট্রো-ঢ ৩১-১৫২৪,bangla,real,real-848e369bc1417e42,real,val
+data/raw_real/lpdb_a/1706.jpg,শেরপুর-ক ১৯-৫৬৭৮,bangla,real,real-8501b8638d5e8c4d,real,val
+data/raw_real/lpdb_a/2319.jpg,ঢাকা মেট্রো-ঢ ২৫-৫৪১০,bangla,real,real-862a737040ba2d07,real,val
+data/raw_real/lpdb_a/2230.jpg,ঢাকা মেট্রো-ছ ১৪-১৩৮৬,bangla,real,real-8768c93fc0349e2b,real,val
+data/raw_real/lpdb_a/1598.jpg,সুনামগঞ্জ-গ ১১-২১৩২,bangla,real,real-87a2c7afbb90ae7a,real,val
+data/raw_real/lpdb_a/1355.jpg,রাজশাহী-ক ১১-৮৯২২,bangla,real,real-87eb1d168e34d217,real,val
+data/raw_real/lpdb_a/2124.jpg,ঢাকা মেট্রো-ঢ ৪৫-২১৯০,bangla,real,real-88475b560078eb83,real,val
+data/raw_real/lpdb_a/473.jpg,কক্সবাজার-ব ১২-৩৪৫৬,bangla,real,real-8972a6ec2cc5827a,real,val
+data/raw_real/lpdb_a/1724.jpg,সিরাজগঞ্জ-হ ২৩-৪৫৬৭,bangla,real,real-89b4e9218c952378,real,val
+data/raw_real/lpdb_a/1911.jpg,চট্ট মেট্রো-ল ১১-৭৬০২,bangla,real,real-8a55c55db333c73e,real,val
+data/raw_real/lpdb_a/294.jpg,ঢাকা মেট্রো-ব ১৪-০০৮২,bangla,real,real-8a5f49868fd61af7,real,val
+data/raw_real/lpdb_a/2462.jpg,মানিকগঞ্জ-গ ২৩-৫৩১১,bangla,real,real-8a70f88a85b38d9d,real,val
+data/raw_real/lpdb_a/416.jpg,বান্দরবান-ছ ১২-৩৪৫৬,bangla,real,real-8a88f7605667c604,real,val
+data/raw_real/lpdb_a/623.jpg,যশোর-খ ১২-৩৪৫৫,bangla,real,real-8b5fc2b2824945cb,real,val
+data/raw_real/lpdb_a/2377.jpg,ঢাকা মেট্রো-ঢ ৩৯-০৯৫৮,bangla,real,real-8b7dd66cd11adb38,real,val
+data/raw_real/lpdb_a/2290.jpg,চট্ট মেট্রো-ট ১১-১০১৭,bangla,real,real-8b91022699591604,real,val
+data/raw_real/lpdb_a/185.jpeg,জামালপুর-ঠ ১১-০৩৯৫,bangla,real,real-8bc2f81a01d8bd01,real,val
+data/raw_real/lpdb_a/160.jpeg,ঢাকা মেট্রো-ঢ ২৬-৮৪৯০,bangla,real,real-8c10dc0eda42281a,real,val
+data/raw_real/lpdb_a/1870.jpg,চট্ট মেট্রো-এ ১১-০৬১১,bangla,real,real-8d16e3a12824e914,real,val
+data/raw_real/lpdb_a/1399.jpg,সাতক্ষীরা-খ ৩৪-৭৮৯০,bangla,real,real-8d51635f5ff93b3b,real,val
+data/raw_real/lpdb_a/905.jpg,সাতক্ষীরা-গ ১৬-৯৯০১,bangla,real,real-8de4c0666577f8f5,real,val
+data/raw_real/lpdb_a/1074.jpg,ঝিনাইদহ-ম ৩৪-৫৬৭৮,bangla,real,real-8ef06b68bd63a1f9,real,val
+data/raw_real/lpdb_a/636.jpg,নীলফামারী-জ ৩৪-৫৬৭৮,bangla,real,real-8ef777a2a33242f8,real,val
+data/raw_real/lpdb_a/2604.jpg,ঢাকা মেট্রো-ট ১৪-২১১১,bangla,real,real-8f88cd58e176f3a0,real,val
+data/raw_real/lpdb_a/1296.jpg,নারায়ণগঞ্জ-স ৩৪-৫৬৭৮,bangla,real,real-900d34f0f4a5f817,real,val
+data/raw_real/lpdb_a/2097.jpg,ঢাকা মেট্রো-ভ ৫১-৬০৪৬,bangla,real,real-90427fc47943afa8,real,val
+data/raw_real/lpdb_a/1392.jpg,সাতক্ষীরা-খ ৭১-৯৫৬৮,bangla,real,real-9096ed2b85fcc1d6,real,val
+data/raw_real/lpdb_a/646.jpg,নোয়াখালী-হ ১১-৯১২৮,bangla,real,real-91a594355e36fea3,real,val
+data/raw_real/lpdb_a/1336.jpg,নেত্রকোণা-ক ২৩-৪৫৬৭,bangla,real,real-92168d5dba860bc6,real,val
+data/raw_real/lpdb_a/676.jpg,পাবনা-ঘ ৯১-০২১৯,bangla,real,real-925275bed44dddee,real,val
+data/raw_real/lpdb_a/1107.jpg,খাগড়াছড়ি-প ২৪-৬৮০১,bangla,real,real-92a3c770e4f2662a,real,val
+data/raw_real/lpdb_a/2590.jpg,নবাবগঞ্জ-ক ১১-৩২২৫,bangla,real,real-92ad098e50911ad8,real,val
+data/raw_real/lpdb_a/259.jpg,ঢাকা মেট্রো-এ ১৫-২৫৯৯,bangla,real,real-92c7dfdc0ed2a3c4,real,val
+data/raw_real/lpdb_a/1718.jpg,সিরাজগঞ্জ-হ ১৯-৫৬৭৮,bangla,real,real-95f8a58b037f5ad7,real,val
+data/raw_real/lpdb_a/2212.jpg,ঢাকা মেট্রো-এ ১৮-৫০৩১,bangla,real,real-961154a5b0186d94,real,val
+data/raw_real/lpdb_a/1250.jpg,মৌলভীবাজার-থ ২৪-৬৮০১,bangla,real,real-96266ec7984ac458,real,val
+data/raw_real/lpdb_a/422.jpg,চট্টগ্রাম-ঠ ৭৮-৯০১২,bangla,real,real-96269352237b8f9c,real,val
+data/raw_real/lpdb_a/1974.jpg,পাবনা-স ৪০-৬১১০,bangla,real,real-964f4143cfc495ae,real,val
+data/raw_real/lpdb_a/2071.jpg,ঢাকা মেট্রো-এ ১৮-৫০৩১,bangla,real,real-96af7e1bad42b74c,real,val
+data/raw_real/lpdb_a/2128.jpg,ঢাকা মেট্রো-ঢ ৩৯-০৯৫৮,bangla,real,real-976ea100dd6196f6,real,val
+data/raw_real/lpdb_a/1666.jpg,কিশোরগঞ্জ-ক ১১-১২০২,bangla,real,real-977d0c54fca753f2,real,val
+data/raw_real/lpdb_a/2566.jpg,ঢাকা মেট্রো-ঢ ১৫-৬৭০৭,bangla,real,real-9780d5fffcae5f8b,real,val
+data/raw_real/lpdb_a/2027.jpg,ঢাকা মেট্রো-ঢ ১২-৬৭৯৯,bangla,real,real-9853ba248d57894c,real,val
+data/raw_real/lpdb_a/1181.jpg,লক্ষ্মীপুর-আ ১২-৩৪৮৯,bangla,real,real-997bbf6abe420a9c,real,val
+data/raw_real/lpdb_a/2289.jpg,নীলফামারী-গ ১৩-১৬৩৩,bangla,real,real-9b3381dced274fa7,real,val
+data/raw_real/lpdb_a/45.jpeg,ঝালকাঠি-স ১১-০০৪৫,bangla,real,real-9bb7a5a7b96f7ad7,real,val
+data/raw_real/lpdb_a/164.jpeg,নাটোর-গ ৩৪-০২১২,bangla,real,real-9c2427c03802f30b,real,val
+data/raw_real/lpdb_a/33.jpeg,পঞ্চগড়-ক ১১-০৪২২,bangla,real,real-9c897ed8ab2d5612,real,val
+data/raw_real/lpdb_a/254.jpg,ঢাকা মেট্রো-ঢ ২১-৮৫৭১,bangla,real,real-9cd4ccc5267be429,real,val
+data/raw_real/lpdb_a/378.jpg,বরগুনা-দ ৭৮-৯০১২,bangla,real,real-9d6b2706b2fc95b5,real,val
+data/raw_real/lpdb_a/13.jpeg,ময়মনসিংহ-গ ১৪-৪২২৪,bangla,real,real-9dc1d7edd57a7fd8,real,val
+data/raw_real/lpdb_a/1983.jpg,ঝালকাঠি-গ ৭৫-১১১২,bangla,real,real-9e146ed99091e3db,real,val
+data/raw_real/lpdb_a/7.jpeg,ময়মনসিংহ-গ ১৩-৫৬৭১,bangla,real,real-9e2455c7f99eae82,real,val
+data/raw_real/lpdb_a/1786.jpg,চট্ট মেট্রো-ঢ ১৩-৯৩৩২,bangla,real,real-9e781e27724adc2c,real,val
+data/raw_real/lpdb_a/1525.jpg,নাটোর-ক ১১-৭০৪৪,bangla,real,real-9f9c70a2e5130ec0,real,val
+data/raw_real/lpdb_a/357.jpg,ঢাকা মেট্রো-ঢ ২৩-৭৭৭৭,bangla,real,real-a083e1f758d4faf3,real,val
+data/raw_real/lpdb_a/1837.jpg,জামালপুর-গ ১২-৮৩৪৫,bangla,real,real-a1ba9432c9f977ea,real,val
+data/raw_real/lpdb_a/2157.jpg,ঢাকা মেট্রো-ব ১১-১০৮০,bangla,real,real-a296b71d9ccd44fa,real,val
+data/raw_real/lpdb_a/1193.jpg,লালমনিরহাট-গ ১২-১১০৩,bangla,real,real-a430b37bf4bb4178,real,val
+data/raw_real/lpdb_a/1191.jpg,লালমনিরহাট-ব ৩৪-৫৬৭৮,bangla,real,real-a43e4af4403a1c42,real,val
+data/raw_real/lpdb_a/717.jpg,পটুয়াখালী-এ ২৩-৪৫৬৭,bangla,real,real-a4a7077c27eb0412,real,val
+data/raw_real/lpdb_a/918.jpg,সিলেট-ক ১২-২৪৭১,bangla,real,real-a5153096b6fabfdd,real,val
+data/raw_real/lpdb_a/2093.jpg,ঢাকা মেট্রো-এ ১৫-৫১৪৬,bangla,real,real-a6abdd74287eb267,real,val
+data/raw_real/lpdb_a/1932.jpg,বগুড়া-স ৪১-১১০৫,bangla,real,real-a7370b39db47c2ba,real,val
+data/raw_real/lpdb_a/1732.jpg,ঠাকুরগাঁও-ঠ ০১-৩৪৫৬,bangla,real,real-a744251c925ba87a,real,val
+data/raw_real/lpdb_a/476.jpg,কুমিল্লা-ভ ১৩-৫৭৯০,bangla,real,real-a7d6add9caa88585,real,val
+data/raw_real/lpdb_a/568.jpg,ফেনী-ঢ ৫৬-৭৮০১,bangla,real,real-a832a81740dc5419,real,val
+data/raw_real/lpdb_a/29.jpeg,ঢাকা মেট্রো-স ১১-৬২৬৪,bangla,real,real-a8bf34c72d1f87eb,real,val
+data/raw_real/lpdb_a/1611.jpg,ঠাকুরগাঁও-ক ১১-৪০৮৩,bangla,real,real-a90fcdd3a20203c8,real,val
+data/raw_real/lpdb_a/796.jpg,পাবনা-গ ১৫-৫৮৬২,bangla,real,real-a9d2cc0294c02101,real,val
+data/raw_real/lpdb_a/2050.jpg,ঢাকা মেট্রো-ভ ১১-৮১৪৪,bangla,real,real-aa4a665f459563af,real,val
+data/raw_real/lpdb_a/2537.jpg,ভোলা-ক ১১-০৯১৪,bangla,real,real-aa842e2917ff2f9e,real,val
+data/raw_real/lpdb_a/730.jpg,রাজবাড়ী-ক ১১-০৭৮৬,bangla,real,real-aae357c9dadbda8f,real,val
+data/raw_real/lpdb_a/114.jpeg,টাঙ্গাইল-ঠ ১১-০০৮৬,bangla,real,real-adce83bd758580f7,real,val
+data/raw_real/lpdb_a/880.jpg,রাজবাড়ী-গ ১১-৬১৪৪,bangla,real,real-adec5ab4ea5611f0,real,val
+data/raw_real/lpdb_a/695.jpg,পিরোজপুর-ঢ ১১-৯১২৮,bangla,real,real-adfc5734d6cabed8,real,val
+data/raw_real/lpdb_a/566.jpg,ফেনী-ঢ ১২-৩৪৫৬,bangla,real,real-ae786c86b50cb0e8,real,val
+data/raw_real/lpdb_a/1480.jpg,ময়মনসিংহ-গ ১২-৪৩৫৫,bangla,real,real-af3d4be22bdeb690,real,val
+data/raw_real/lpdb_a/101.jpeg,টাঙ্গাইল-গ ১৩-২৭০৫,bangla,real,real-afdf71a866315ee5,real,val
+data/raw_real/lpdb_a/930.jpg,দিনাজপুর-ক ১১-৭৭৫১,bangla,real,real-b03b272d2a8240b0,real,val
+data/raw_real/lpdb_a/873.jpg,রাজ মেট্রো-ছ ১১-০০০৬,bangla,real,real-b0bb9203a8cb8227,real,val
+data/raw_real/lpdb_a/2292.jpg,কুমিল্লা-ক ১২-৩৬৪৪,bangla,real,real-b0d24d7c25d2a035,real,val
+data/raw_real/lpdb_a/981.jpg,ফেনী-গ ১১-৯৩৬৭,bangla,real,real-b174e3d32689c2ee,real,val
+data/raw_real/lpdb_a/2534.jpg,নবাবগঞ্জ-গ ১৪-৮১১৮,bangla,real,real-b1d4f424ae02c125,real,val
+data/raw_real/lpdb_a/2609.jpg,কুড়িগ্রাম-ক ১২-৫০১৩,bangla,real,real-b1de1ba756d0aea0,real,val
+data/raw_real/lpdb_a/2600.jpg,ভোলা-ক ১১-৮৭২১,bangla,real,real-b1ea2a1a2e39d6a1,real,val
+data/raw_real/lpdb_a/2218.jpg,ঢাকা মেট্রো-ঢ ৩১-০০৮০,bangla,real,real-b226919b604452a6,real,val
+data/raw_real/lpdb_a/2253.jpg,সাতক্ষীরা-ক ১১-৮২৬৫,bangla,real,real-b2a026d321734a7e,real,val
+data/raw_real/lpdb_a/2179.jpg,ঢাকা মেট্রো-ঢ ২২-২৮২৯,bangla,real,real-b2dab4ddbfa3039d,real,val
+data/raw_real/lpdb_a/1691.jpg,লক্ষ্মীপুর-ক ১১-৩২৫২,bangla,real,real-b383c437192d30bd,real,val
+data/raw_real/lpdb_a/329.jpg,ঢাকা মেট্রো-ঢ ৪৭-৯২৭২,bangla,real,real-b4a36012d18edf0f,real,val
+data/raw_real/lpdb_a/256.jpg,ঢাকা মেট্রো-ব ১১-১৫৮৪,bangla,real,real-b50fc11d0b187140,real,val
+data/raw_real/lpdb_a/1677.jpg,কিশোরগঞ্জ-ক ১১-৫০৬১,bangla,real,real-b533697f6f9779e7,real,val
+data/raw_real/lpdb_a/879.jpg,রাজবাড়ী-ক ১১-৩৩০১,bangla,real,real-b588a4a35fb34c57,real,val
+data/raw_real/lpdb_a/1553.jpg,শেরপুর-গ ১১-৬৪৯৬,bangla,real,real-b5c21ff0e9ec7712,real,val
+data/raw_real/lpdb_a/736.jpg,রাজবাড়ী-উ ৩৪-৫৬৭৮,bangla,real,real-b6e4fea6cc2de6ff,real,val
+data/raw_real/lpdb_a/534.jpg,দিনাজপুর-ড ৮৯-০১২৩,bangla,real,real-b7950de0bca85e97,real,val
+data/raw_real/lpdb_a/1896.jpg,ঢাকা মেট্রো-প ১১-১৩৮২,bangla,real,real-b7ead09ebea6ac11,real,val
+data/raw_real/lpdb_a/1842.jpg,ঢাকা মেট্রো-ক ৩৯-৪৪৮৮,bangla,real,real-b81b60b3d1ccf067,real,val
+data/raw_real/lpdb_a/902.jpg,রংপুর-ক ১১-২৯১০,bangla,real,real-b89e07f2c18f36cf,real,val
+data/raw_real/lpdb_a/308.jpg,ঢাকা মেট্রো-ঢ ৩১-৯৯৭৪,bangla,real,real-b8d16702e9ba03db,real,val
+data/raw_real/lpdb_a/2449.jpg,নাটোর-গ ১১-১০৬৮,bangla,real,real-b8d1d207e2c70aa1,real,val
+data/raw_real/lpdb_a/778.jpg,নোয়াখালী-ক ১১-২৮৫৮,bangla,real,real-b986df0621b974c0,real,val
+data/raw_real/lpdb_a/1792.jpg,ঢাকা মেট্রো-ঢ ৩৯-২৯৯৯,bangla,real,real-bb31fcc364123370,real,val
+data/raw_real/lpdb_a/2371.jpg,ঢাকা মেট্রো-ঢ ২৭-৬৯৯৬,bangla,real,real-bb5c1bcdb36070a8,real,val
+data/raw_real/lpdb_a/2563.jpg,চট্ট মেট্রো-ঢ ১১-৭২৮৮,bangla,real,real-bcdf021284c3128c,real,val
+data/raw_real/lpdb_a/196.jpeg,নাটোর-গ ১২-৩২৯৭,bangla,real,real-bce2b41dc45fc770,real,val
+data/raw_real/lpdb_a/302.jpg,ঢাকা মেট্রো-ব ১৪-০০৮২,bangla,real,real-be00ac5b3189c237,real,val
+data/raw_real/lpdb_a/34.jpeg,ঢাকা মেট্রো-ট ১১-৪৪০৩,bangla,real,real-be62b9b0e3724909,real,val
+data/raw_real/lpdb_a/1507.jpg,নরসিংদী-গ ১১-৫১৪৩,bangla,real,real-be6a475aea6a6b68,real,val
+data/raw_real/lpdb_a/2207.jpg,ঢাকা মেট্রো-ঢ ২১-১০৭৬,bangla,real,real-beae270d75d2b591,real,val
+data/raw_real/lpdb_a/801.jpg,পাবনা-ক ১২-২০৪৪,bangla,real,real-bf640c6e9e497018,real,val
+data/raw_real/lpdb_a/2173.jpg,ঢাকা মেট্রো-গ ৪৫-৫৬৮১,bangla,real,real-bfc503a6e574773e,real,val
+data/raw_real/lpdb_a/551.jpg,ফরিদপুর-দ ৩৪-৫৬৭৮,bangla,real,real-bfcac830a7f87b6f,real,val
+data/raw_real/lpdb_a/808.jpg,পটুয়াখালী-গ ১১-৬৭৬৭,bangla,real,real-c00a38bc82882615,real,val
+data/raw_real/lpdb_a/925.jpg,সিলেট-ক ১২-০৩৪৫,bangla,real,real-c05c02fc72cd0e93,real,val
+data/raw_real/lpdb_a/2374.jpg,ঢাকা মেট্রো-ঢ ২৫-০৩৩৯,bangla,real,real-c08b9ee07ec11911,real,val
+data/raw_real/lpdb_a/562.jpg,ফেনী-গ ১১-৮৭৫৯,bangla,real,real-c26ce6dd283d8886,real,val
+data/raw_real/lpdb_a/2017.jpg,ঢাকা মেট্রো-গ ৫৯-৩২৮৯,bangla,real,real-c28535ae57e56918,real,val
+data/raw_real/lpdb_a/218.jpg,ঢাকা মেট্রো-ঢ ১৭-৬২৮৯,bangla,real,real-c52070489282c352,real,val
+data/raw_real/lpdb_a/2148.jpg,ঢাকা মেট্রো-ঢ ৩৭-৫৩৫৫,bangla,real,real-c576c8581e2beed1,real,val
+data/raw_real/lpdb_a/163.jpeg,যশোর-গ ১৪-৫৬৩৪,bangla,real,real-c5add7e84b7189f7,real,val
+data/raw_real/lpdb_a/1998.jpg,ভোলা-ক ৫১-১০৭৪,bangla,real,real-c5f1051929a3ec83,real,val
+data/raw_real/lpdb_a/1890.jpg,ঢাকা মেট্রো-ঢ ২৬-৫৯১৬,bangla,real,real-c5f8d0b8211f273c,real,val
+data/raw_real/lpdb_a/1826.jpg,জামালপুর-ক ১৩-৪১১১,bangla,real,real-c6f6727424b02bd2,real,val
+data/raw_real/lpdb_a/468.jpg,কক্সবাজার-ব ২৩-৪৫৬৭,bangla,real,real-c7376fd094ab66cc,real,val
+data/raw_real/lpdb_a/602.jpg,হবিগঞ্জ-হ ৩৪-৫৬৭৮,bangla,real,real-c73b0a85067ae37b,real,val
+data/raw_real/lpdb_a/2385.jpg,ঢাকা মেট্রো-ঢ ২১-৭৬৬১,bangla,real,real-c753c5ee5e6f7bc0,real,val
+data/raw_real/lpdb_a/852.jpg,রাজ মেট্রো-ভ ৫১-০০৫৬,bangla,real,real-c92324b226c7d04f,real,val
+data/raw_real/lpdb_a/2054.jpg,ঢাকা মেট্রো-গ ২০-৩৩৪৯,bangla,real,real-c9e3fcf27e3812fa,real,val
+data/raw_real/lpdb_a/2659.jpg,গোপালগঞ্জ-গ ১৩-৬৩৭১,bangla,real,real-c9fa50a7f9d49ea3,real,val
+data/raw_real/lpdb_a/1670.jpg,ঝালকাঠি-ল ১২-৩৪৮৯,bangla,real,real-ca6a966874432622,real,val
+data/raw_real/lpdb_a/1098.jpg,জয়পুরহাট-ন ১২-৩৪৫৬,bangla,real,real-cac6ee1cca74ef5f,real,val
+data/raw_real/lpdb_a/1354.jpg,রাজশাহী-স ৩৪-৫৬৭৮,bangla,real,real-cb108b5b731d4f25,real,val
+data/raw_real/lpdb_a/2414.jpg,ঢাকা মেট্রো-ঢ ৩১-০০৮০,bangla,real,real-cb2a4ba265788df5,real,val
+data/raw_real/lpdb_a/916.jpg,সিলেট-ক ১১-৫৬৯২,bangla,real,real-cb31f1b82d59fa90,real,val
+data/raw_real/lpdb_a/1070.jpg,লালমনিরহাট-ক ১১-২১৬৭,bangla,real,real-cc32ac4feed4c8fb,real,val
+data/raw_real/lpdb_a/940.jpg,টাঙ্গাইল-ক ১২-৯১০০,bangla,real,real-ccf7c4e9164d7006,real,val
+data/raw_real/lpdb_a/2134.jpg,ঢাকা মেট্রো-ঝ ৩৮-১১২৫,bangla,real,real-cd63191a510b8eca,real,val
+data/raw_real/lpdb_a/187.jpeg,জামালপুর-ঠ ১১-০৬৬২,bangla,real,real-cd71e97892cbea19,real,val
+data/raw_real/lpdb_a/2635.jpg,পঞ্চগড়-ক ১১-১৪০৩,bangla,real,real-cda15d83b1e9bce5,real,val
+data/raw_real/lpdb_a/1663.jpg,খুলনা মেট্রো-গ ১৩-৩৫৫৩,bangla,real,real-ce2667f4df59c554,real,val
+data/raw_real/lpdb_a/1401.jpg,সাতক্ষীরা-খ ৭৮-৯০১২,bangla,real,real-cfd19fe4b310b140,real,val
+data/raw_real/lpdb_a/757.jpg,যশোর-ক ১১-৮২৯৫,bangla,real,real-d014b6b4d819ef18,real,val
+data/raw_real/lpdb_a/2225.jpg,ঢাকা মেট্রো-ল ১৪-৮২২৩,bangla,real,real-d0cd5f60e4baf467,real,val
+data/raw_real/lpdb_a/1682.jpg,কুড়িগ্রাম-ক ১১-০৪০৯,bangla,real,real-d117a7663c9a080e,real,val
+data/raw_real/lpdb_a/1705.jpg,শেরপুর-ক ৮১-১৯১২,bangla,real,real-d25db3fe6a4b3811,real,val
+data/raw_real/lpdb_a/448.jpg,কক্সবাজার-ব ১৩-৫৭৯০,bangla,real,real-d260bb6b360ed0ba,real,val
+data/raw_real/lpdb_a/624.jpg,যশোর-খ ২৪-৬৮০১,bangla,real,real-d442a2b4790db25d,real,val
+data/raw_real/lpdb_a/2138.jpg,ঢাকা মেট্রো-ঢ ৩৮-৮১০২,bangla,real,real-d488839ace0f0d95,real,val
+data/raw_real/lpdb_a/498.jpg,কুমিল্লা-ভ ২৩-৪৫৫৭,bangla,real,real-d592f955bde4953e,real,val
+data/raw_real/lpdb_a/559.jpg,ফেনী-ঢ ২৪-৬৮০১,bangla,real,real-d62e23cbfb794d2a,real,val
+data/raw_real/lpdb_a/1944.jpg,খুলনা মেট্রো-এ ০৫-০০০৪,bangla,real,real-d6604a41938e20a7,real,val
+data/raw_real/lpdb_a/1329.jpg,নেত্রকোণা-ক ০১-৩৪৫৬,bangla,real,real-d71d97728c8cc214,real,val
+data/raw_real/lpdb_a/2559.jpg,কক্সবাজার-ক ১১-৩১৯৫,bangla,real,real-d79112363f5aecdd,real,val
+data/raw_real/lpdb_a/2249.jpg,ঢাকা মেট্রো-থ ৪৩-১০৪০,bangla,real,real-d837bb8995f47685,real,val
+data/raw_real/lpdb_a/2037.jpg,ঢাকা মেট্রো-ঢ ৩১-৮৪৩৫,bangla,real,real-d898ea840791c9d5,real,val
+data/raw_real/lpdb_a/343.jpg,ঢাকা মেট্রো-ঝ ১৩-১৭৯৯,bangla,real,real-d94f8cf6498489c1,real,val
+data/raw_real/lpdb_a/1315.jpg,নাটোর-ল ১৯-৫৬৭৮,bangla,real,real-da2dfe8f63364340,real,val
+data/raw_real/lpdb_a/50.jpeg,ময়মনসিংহ-ক ১১-৯৪৪০,bangla,real,real-db50853d3b40625b,real,val
+data/raw_real/lpdb_a/2478.jpg,বরিশাল-গ ১১-৩৪০৭,bangla,real,real-db541c00c7cc723d,real,val
+data/raw_real/lpdb_a/1697.jpg,শরীয়তপুর-চ ৩৪-৫৬৭৮,bangla,real,real-db8329c795bc1913,real,val
+data/raw_real/lpdb_a/1537.jpg,সাতক্ষীরা-ক ১২-২৯৮২,bangla,real,real-dc101a3799ae0233,real,val
+data/raw_real/lpdb_a/2484.jpg,মানিকগঞ্জ-গ ৯০-৪০১২,bangla,real,real-dc7b2bf7fd6b91e4,real,val
+data/raw_real/lpdb_a/1774.jpg,চট্ট মেট্রো-ম ০৫-০৮৮০,bangla,real,real-ddbb38dc4d43e70b,real,val
+data/raw_real/lpdb_a/1134.jpg,খুলনা-স ১২-৩৪৫৬,bangla,real,real-de8cdd10436bea0c,real,val
+data/raw_real/lpdb_a/1746.jpg,ঢাকা মেট্রো-ঢ ২২-১৪৮০,bangla,real,real-def1c7053b028a26,real,val
+data/raw_real/lpdb_a/967.jpg,ঢাকা মেট্রো-ক ৩৩-০৮২৩,bangla,real,real-def9e95017fc4b21,real,val
+data/raw_real/lpdb_a/1106.jpg,খাগড়াছড়ি-প ১৩-৫৭৯০,bangla,real,real-dfa7bc9ad5706d52,real,val
+data/raw_real/lpdb_a/202.jpg,ঢাকা মেট্রো-ঝ ১২-২৯২৯,bangla,real,real-e00d938c4814a9d5,real,val
+data/raw_real/lpdb_a/97.jpeg,টাঙ্গাইল-গ ১১-৪১৭৪,bangla,real,real-e06ff823c02c796a,real,val
+data/raw_real/lpdb_a/395.jpg,বরিশাল-ঠ ১২-৩৪৫৬,bangla,real,real-e0cc2a33903c0d79,real,val
+data/raw_real/lpdb_a/1501.jpg,ঝিনাইদহ-ক ১২-৮৩৬১,bangla,real,real-e32ee225739fae4c,real,val
+data/raw_real/lpdb_a/2250.jpg,ফরিদপুর-গ ১২-৭২৮৮,bangla,real,real-e427e3a683f83496,real,val
+data/raw_real/lpdb_a/856.jpg,রাজ মেট্রো-উ ১১-০১৬৩,bangla,real,real-e67a42718b1a9523,real,val
+data/raw_real/lpdb_a/1388.jpg,সাতক্ষীরা-খ ৩৪-৫৬৭৮,bangla,real,real-e6deef70399663c8,real,val
+data/raw_real/lpdb_a/2001.jpg,বরিশাল-ক ৬৫-৭৪১১,bangla,real,real-e7f40e655d871ec0,real,val
+data/raw_real/lpdb_a/828.jpg,পিরোজপুর-ক ১১-৫৬১১,bangla,real,real-e8f78b914af3e9ad,real,val
+data/raw_real/lpdb_a/1370.jpg,রংপুর-ল ৯১-০২১৯,bangla,real,real-e98b10e0f781aa77,real,val
+data/raw_real/lpdb_a/1640.jpg,খুলনা মেট্রো-গ ১৩-০১৩৯,bangla,real,real-e9e58f1c8b1bb0fd,real,val
+data/raw_real/lpdb_a/82.jpg,খুলনা মেট্রো-ভ ১১-০১৭৪,bangla,real,real-ea3d09c75ec742d0,real,val
+data/raw_real/lpdb_a/539.jpg,দিনাজপুর-ড ১২-৩৪৫৬,bangla,real,real-eabdcdd5e8aa8f0c,real,val
+data/raw_real/lpdb_a/2661.jpg,ভোলা-ক ১১-০৩৬,bangla,real,real-eac17f4f306aa284,real,val
+data/raw_real/lpdb_a/776.jpg,নোয়াখালী-ক ১১-১৮৬৫,bangla,real,real-eade25b7e8cddd3e,real,val
+data/raw_real/lpdb_a/358.jpg,ঢাকা মেট্রো-ব ১১-১২৩৬,bangla,real,real-eaf7a6da460f9273,real,val
+data/raw_real/lpdb_a/644.jpg,নীলফামারী-জ ১২-৩৪৫৬,bangla,real,real-eb63e2776de9b116,real,val
+data/raw_real/lpdb_a/1717.jpg,সিরাজগঞ্জ-হ ১১-৯১২৮,bangla,real,real-ec1bab7d55e9a633,real,val
+data/raw_real/lpdb_a/882.jpg,রাজবাড়ী-ক ১১-২৯৩৩,bangla,real,real-ec81f80e8261364f,real,val
+data/raw_real/lpdb_a/608.jpg,জামালপুর-জ ১৩-৫৭৯০,bangla,real,real-ece002de9f32be36,real,val
+data/raw_real/lpdb_a/1130.jpg,খুলনা-স ১৩-৫৭৯০,bangla,real,real-ede0903a1bcadc37,real,val
+data/raw_real/lpdb_a/166.jpeg,ঢাকা মেট্রো-এ ১৩-৯৭৩৬,bangla,real,real-ede1324668807cdc,real,val
+data/raw_real/lpdb_a/780.jpg,নোয়াখালী-গ ১১-৫৭০৭,bangla,real,real-eef006823d4a62d1,real,val
+data/raw_real/lpdb_a/658.jpg,নবাবগঞ্জ-ছ ১২-৩৪৫৬,bangla,real,real-f03dc92484638d7f,real,val
+data/raw_real/lpdb_a/1531.jpg,সাতক্ষীরা-দ ১১-৩০৫৯,bangla,real,real-f05c06f87c4c22b7,real,val
+data/raw_real/lpdb_a/2572.jpg,ঢাকা মেট্রো-স ৩১-০১০৫,bangla,real,real-f0602328710a66a7,real,val
+data/raw_real/lpdb_a/1319.jpg,নাটোর-ল ৯১-০২১৯,bangla,real,real-f0c5e7f00cd74d46,real,val
+data/raw_real/lpdb_a/2012.jpg,সিলেট মেট্রো-ক ১১-১৮৩৬,bangla,real,real-f0e6ed83e72cd2f8,real,val
+data/raw_real/lpdb_a/612.jpg,জামালপুর-গ ১২-৬৮১২,bangla,real,real-f115cea5d9a78397,real,val
+data/raw_real/lpdb_a/2454.jpg,ঢাকা মেট্রো-গ ৩৪-৪৩১৩,bangla,real,real-f20d7368b06c4803,real,val
+data/raw_real/lpdb_a/1238.jpg,মেহেরপুর-উ ১২-৯০১২,bangla,real,real-f42685a4d7c7af47,real,val
+data/raw_real/lpdb_a/724.jpg,রাজ মেট্রো-ভ ৯১-০২১৯,bangla,real,real-f46971c590045ece,real,val
+data/raw_real/lpdb_a/263.jpg,ঢাকা মেট্রো-ঢ ১৯-৫৮৪৭,bangla,real,real-f5b8cc3d8f78b285,real,val
+data/raw_real/lpdb_a/2306.jpg,ঢাকা মেট্রো-ভ ১৫-৮৮৭৭,bangla,real,real-f6bb1e99decdec03,real,val
+data/raw_real/lpdb_a/1337.jpg,নড়াইল-শ ২৪-৬৮০১,bangla,real,real-f80a98c7575d5ad0,real,val
+data/raw_real/lpdb_a/2363.jpg,ঢাকা মেট্রো-ঢ ১৭-১১৩৩,bangla,real,real-f89cf493616e16de,real,val
+data/raw_real/lpdb_a/1359.jpg,রাজশাহী-স ৩৪-৭৮৯০,bangla,real,real-f8c7199c85f73de7,real,val
+data/raw_real/lpdb_a/1014.jpg,হবিগঞ্জ-গ ১১-৪২২৫,bangla,real,real-f8f89413f6ac9a5c,real,val
+data/raw_real/lpdb_a/2354.jpg,ঢাকা মেট্রো-ঢ ১৩-৮৮০২,bangla,real,real-f96c08116e9b676d,real,val
+data/raw_real/lpdb_a/638.jpg,নীলফামারী-জ ০১-৩৪৫৬,bangla,real,real-f9cc3ba7e112e88d,real,val
+data/raw_real/lpdb_a/1675.jpg,কিশোরগঞ্জ-গ ০২-৮১২৪,bangla,real,real-fa42f62b691f8659,real,val
+data/raw_real/lpdb_a/1914.jpg,ঢাকা মেট্রো-ঝ ১২-৪১৭৬,bangla,real,real-fa8955b0890c6605,real,val
+data/raw_real/lpdb_a/1878.jpg,ঢাকা মেট্রো-ঢ ২৫-২০৩২,bangla,real,real-faa89aa8e3f85b58,real,val
+data/raw_real/lpdb_a/2094.jpg,ঢাকা মেট্রো-ঢ ২৫-০৩৩৯,bangla,real,real-fbdc1abf1d2ba34e,real,val
+data/raw_real/lpdb_a/884.jpg,রাজবাড়ী-ক ৩৮-৬৫১১,bangla,real,real-fe06456e79adc8c7,real,val
+data/raw_real/lpdb_a/1733.jpg,ঠাকুরগাঁও-ঠ ৩৪-৬৭৮৫,bangla,real,real-fec1040297b59a32,real,val
+data/raw_real/lpdb_a/1441.jpg,মানিকগঞ্জ-ক ১,bangla,real,real-ff59fa8f6fc4ba72,real,val

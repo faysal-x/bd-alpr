@@ -1,0 +1,395 @@
+image_path,text,script,format_kind,base_id,source,split
+data/synthetic/images/val/00336c2f2aa65ce9_00.png,BRAHMANBARIA-KA 31-2573,english,en_district_two_line,00336c2f2aa65ce9,synthetic,val
+data/synthetic/images/val/01062f79a966a558_00.png,ফেনী-ভ ৫৪-০৭৪৯,bangla,bn_district_two_line,01062f79a966a558,synthetic,val
+data/synthetic/images/val/01598a5a5b542a78_00.png,শরীয়তপুর-ঘ ৭০-১৪১১,bangla,bn_district_two_line,01598a5a5b542a78,synthetic,val
+data/synthetic/images/val/02fae8ef24b6ddbd_00.png,মাদারীপুর-ভ ৯৭-৮২৬৫,bangla,bn_district_one_line,02fae8ef24b6ddbd,synthetic,val
+data/synthetic/images/val/035fccd45bc0f069_00.png,মৌলভীবাজার-ঠ ৬০-৬৯১৬,bangla,bn_district_two_line,035fccd45bc0f069,synthetic,val
+data/synthetic/images/val/03a89e18de291f41_00.png,GOPALGANJ-DHA 75-0790,english,en_district_one_line,03a89e18de291f41,synthetic,val
+data/synthetic/images/val/051f467cbda05001_00.png,রাজশাহী মেট্রো-ব ৮৭-৯৩৭০,bangla,bn_metro_two_line,051f467cbda05001,synthetic,val
+data/synthetic/images/val/05fd555f8fe1c422_00.png,গাইবান্ধা-ছ ৩২-৮৬৪৮,bangla,bn_district_one_line,05fd555f8fe1c422,synthetic,val
+data/synthetic/images/val/0791044020f41839_00.png,CHUADANGA-LA 79-8038,english,en_district_two_line,0791044020f41839,synthetic,val
+data/synthetic/images/val/0876c4170fe90bcf_00.png,রাজশাহী-র ৮৪-২০৪২,bangla,bn_district_one_line,0876c4170fe90bcf,synthetic,val
+data/synthetic/images/val/09d7154864a87cf8_00.png,BHOLA-LA 78-6303,english,en_district_one_line,09d7154864a87cf8,synthetic,val
+data/synthetic/images/val/0ae9628201e7d183_00.png,JASHORE-MA 17-0838,english,en_district_one_line,0ae9628201e7d183,synthetic,val
+data/synthetic/images/val/0b27bf822fbe1900_00.png,রাজবাড়ী-ভ ৪৫-৭৯৩৫,bangla,bn_district_two_line,0b27bf822fbe1900,synthetic,val
+data/synthetic/images/val/0c85e37018cf009e_00.png,নড়াইল-ম ৮২-২২২০,bangla,bn_district_two_line,0c85e37018cf009e,synthetic,val
+data/synthetic/images/val/0e379a9ff57e5ead_00.png,যশোর-ত ১২-৮৭২৯,bangla,bn_district_one_line,0e379a9ff57e5ead,synthetic,val
+data/synthetic/images/val/0ef808fa234cab81_00.png,GOPALGANJ-HA 12-4260,english,en_district_two_line,0ef808fa234cab81,synthetic,val
+data/synthetic/images/val/0f9586ec33c6e6af_00.png,ঢাকা-ক ৬৫-১২২৫,bangla,bn_district_two_line,0f9586ec33c6e6af,synthetic,val
+data/synthetic/images/val/0ffafcc7f02e86c8_00.png,২৮-১৬৫২,bangla,bn_numeric,0ffafcc7f02e86c8,synthetic,val
+data/synthetic/images/val/103585e545a287dc_00.png,নীলফামারী-হ ৮৪-৪৪১৩,bangla,bn_district_two_line,103585e545a287dc,synthetic,val
+data/synthetic/images/val/106a2f29d9ed6515_00.png,ঝিনাইদহ-প ৯২-৫৮৬২,bangla,bn_district_one_line,106a2f29d9ed6515,synthetic,val
+data/synthetic/images/val/10be19d826f8ccc2_00.png,GAIBANDHA-HA 21-7119,english,en_district_one_line,10be19d826f8ccc2,synthetic,val
+data/synthetic/images/val/1102cce3f27c51d6_00.png,সিরাজগঞ্জ-চ ১২-৫৪০৭,bangla,bn_district_one_line,1102cce3f27c51d6,synthetic,val
+data/synthetic/images/val/11998746f84790d2_00.png,গাজীপুর-র ৫৩-২৭৯৯,bangla,bn_district_two_line,11998746f84790d2,synthetic,val
+data/synthetic/images/val/1247e2cadbb217ca_00.png,DHAKA METRO-JA 55-0172,english,en_metro_two_line,1247e2cadbb217ca,synthetic,val
+data/synthetic/images/val/13daa532a208bc02_00.png,টাঙ্গাইল-ম ৯৪-১১৪৫,bangla,bn_district_two_line,13daa532a208bc02,synthetic,val
+data/synthetic/images/val/149fffec8425533d_00.png,রাজবাড়ী-ট ৩০-০৯৯৮,bangla,bn_district_two_line,149fffec8425533d,synthetic,val
+data/synthetic/images/val/14a0bfefe487d132_00.png,কুষ্টিয়া-ক ৫৮-৫৪৪৮,bangla,bn_district_one_line,14a0bfefe487d132,synthetic,val
+data/synthetic/images/val/14ef8cbf84f0f4fb_00.png,সিরাজগঞ্জ-চ ৬২-৯১১৬,bangla,bn_district_two_line,14ef8cbf84f0f4fb,synthetic,val
+data/synthetic/images/val/159b02927e9dd903_00.png,নাটোর-য ২৬-৭৭৬০,bangla,bn_district_two_line,159b02927e9dd903,synthetic,val
+data/synthetic/images/val/15ab56cd05bdccec_00.png,MEHERPUR-TA 45-6816,english,en_district_one_line,15ab56cd05bdccec,synthetic,val
+data/synthetic/images/val/16b65018519d407a_00.png,নোয়াখালী-ঠ ৫৩-৪৩৫৭,bangla,bn_district_two_line,16b65018519d407a,synthetic,val
+data/synthetic/images/val/17154cf391127cda_00.png,SUNAMGANJ-SHA 86-1808,english,en_district_one_line,17154cf391127cda,synthetic,val
+data/synthetic/images/val/17cebd182159dc17_00.png,রাঙ্গামাটি-ঝ ৫১-৮৮৫৫,bangla,bn_district_one_line,17cebd182159dc17,synthetic,val
+data/synthetic/images/val/186dc7d6ef39e4ff_00.png,CHATTOGRAM-KA 74-9417,english,en_district_two_line,186dc7d6ef39e4ff,synthetic,val
+data/synthetic/images/val/186dc9b24a370bfa_00.png,পিরোজপুর-গ ৮৪-১১০১,bangla,bn_district_one_line,186dc9b24a370bfa,synthetic,val
+data/synthetic/images/val/18869b39808b49de_00.png,রংপুর মেট্রো-ব ৬৬-৯৮৬৯,bangla,bn_metro_two_line,18869b39808b49de,synthetic,val
+data/synthetic/images/val/1886cba13692e8d2_00.png,সিরাজগঞ্জ-হ ৭৪-২২৪৩,bangla,bn_district_two_line,1886cba13692e8d2,synthetic,val
+data/synthetic/images/val/19f15fa006b7bec7_00.png,RAJBARI-BA 91-0418,english,en_district_one_line,19f15fa006b7bec7,synthetic,val
+data/synthetic/images/val/1af262beef999ed2_00.png,নাটোর-য ৩৮-২৪২৯,bangla,bn_district_one_line,1af262beef999ed2,synthetic,val
+data/synthetic/images/val/1c3d786c56201023_00.png,KHAGRACHHARI-DHA 24-1666,english,en_district_one_line,1c3d786c56201023,synthetic,val
+data/synthetic/images/val/1d0a9ed29eb65138_00.png,ময়মনসিংহ মেট্রো-দ ১৯-৯৩৮১,bangla,bn_metro_two_line,1d0a9ed29eb65138,synthetic,val
+data/synthetic/images/val/1d4197c466de26f0_00.png,পিরোজপুর-ঢ ৪৩-০৪২৯,bangla,bn_district_one_line,1d4197c466de26f0,synthetic,val
+data/synthetic/images/val/1d4d4f684bf82f5a_00.png,32-1141,english,en_numeric,1d4d4f684bf82f5a,synthetic,val
+data/synthetic/images/val/1dbb3c36133960d4_00.png,বগুড়া-খ ২০-৮২৭১,bangla,bn_district_two_line,1dbb3c36133960d4,synthetic,val
+data/synthetic/images/val/1df562d2ff9ff4bf_00.png,মেহেরপুর-ণ ৭৪-৭৫৭৪,bangla,bn_district_two_line,1df562d2ff9ff4bf,synthetic,val
+data/synthetic/images/val/1e81f832fb537b72_00.png,নেত্রকোণা-দ ৯০-৮০১৭,bangla,bn_district_one_line,1e81f832fb537b72,synthetic,val
+data/synthetic/images/val/1f8948edc31fde70_00.png,BARISHAL-THA 94-9534,english,en_district_one_line,1f8948edc31fde70,synthetic,val
+data/synthetic/images/val/1fb947262056de4d_00.png,পাবনা-ভ ৬৭-৭০৮১,bangla,bn_district_two_line,1fb947262056de4d,synthetic,val
+data/synthetic/images/val/20bf82a35a98eb71_00.png,গোপালগঞ্জ-ল ৭২-৮৪৭০,bangla,bn_district_one_line,20bf82a35a98eb71,synthetic,val
+data/synthetic/images/val/213e0db7a6ca726f_00.png,NETROKONA-BA 46-0601,english,en_district_one_line,213e0db7a6ca726f,synthetic,val
+data/synthetic/images/val/21b7be03a1b611ea_00.png,চুয়াডাঙ্গা-ন ৪৮-২৭৮২,bangla,bn_district_two_line,21b7be03a1b611ea,synthetic,val
+data/synthetic/images/val/21f716ffe81985fd_00.png,ঢাকা মেট্রো-শ ৯৩-৬৯৭৫,bangla,bn_metro_one_line,21f716ffe81985fd,synthetic,val
+data/synthetic/images/val/22a363ead0caea71_00.png,87-2625,english,en_numeric,22a363ead0caea71,synthetic,val
+data/synthetic/images/val/22fee5f4b3fdace9_00.png,KHAGRACHHARI-BA 62-4372,english,en_district_one_line,22fee5f4b3fdace9,synthetic,val
+data/synthetic/images/val/23814aaefa420ed2_00.png,সিলেট মেট্রো-ম ২৫-২৩৯৫,bangla,bn_metro_two_line,23814aaefa420ed2,synthetic,val
+data/synthetic/images/val/23b1cac6d5beb6be_00.png,FENI-GA 30-8938,english,en_district_one_line,23b1cac6d5beb6be,synthetic,val
+data/synthetic/images/val/23fe93996c0538aa_00.png,রংপুর-থ ৯৫-৫২৬২,bangla,bn_district_one_line,23fe93996c0538aa,synthetic,val
+data/synthetic/images/val/24385c0407653aa7_00.png,MYMENSINGH-DHA 76-8762,english,en_district_one_line,24385c0407653aa7,synthetic,val
+data/synthetic/images/val/24cc8a9d4c53569d_00.png,MOULVIBAZAR-JA 30-0532,english,en_district_two_line,24cc8a9d4c53569d,synthetic,val
+data/synthetic/images/val/2635c2a268d1dfb4_00.png,মুন্সিগঞ্জ-ল ৪৬-৭২৩১,bangla,bn_district_one_line,2635c2a268d1dfb4,synthetic,val
+data/synthetic/images/val/26d02a5b98c4dbe0_00.png,SIRAJGANJ-MA 32-6852,english,en_district_two_line,26d02a5b98c4dbe0,synthetic,val
+data/synthetic/images/val/273dd6d870f6dfc1_00.png,চুয়াডাঙ্গা-ট ৮৮-৯৫৪৮,bangla,bn_district_one_line,273dd6d870f6dfc1,synthetic,val
+data/synthetic/images/val/27edf3e439f753da_00.png,নোয়াখালী-জ ৬২-০২৩২,bangla,bn_district_one_line,27edf3e439f753da,synthetic,val
+data/synthetic/images/val/27f4cdf79225b901_00.png,চাঁপাইনবাবগঞ্জ-প ৯০-৪০৭৯,bangla,bn_district_one_line,27f4cdf79225b901,synthetic,val
+data/synthetic/images/val/283cd9995c454580_00.png,পটুয়াখালী-ত ৪৮-২৪৭৯,bangla,bn_district_two_line,283cd9995c454580,synthetic,val
+data/synthetic/images/val/286f6be3138ff1a9_00.png,রাজবাড়ী-গ ২২-১৭৯৮,bangla,bn_district_two_line,286f6be3138ff1a9,synthetic,val
+data/synthetic/images/val/28b0073c77e30523_00.png,মেহেরপুর-ট ৯১-৮৪৯৬,bangla,bn_district_two_line,28b0073c77e30523,synthetic,val
+data/synthetic/images/val/28e80903f1b1706b_00.png,সাতক্ষীরা-ন ৮৭-০২৫২,bangla,bn_district_two_line,28e80903f1b1706b,synthetic,val
+data/synthetic/images/val/2c07036e92fed2e9_00.png,নড়াইল-জ ৬৩-৪১৯৮,bangla,bn_district_two_line,2c07036e92fed2e9,synthetic,val
+data/synthetic/images/val/2c1a97d6cd5a0a3c_00.png,নীলফামারী-ম ২৭-২৪৩৪,bangla,bn_district_two_line,2c1a97d6cd5a0a3c,synthetic,val
+data/synthetic/images/val/2d230cd1fe0e12bb_00.png,NOAKHALI-HA 53-9718,english,en_district_two_line,2d230cd1fe0e12bb,synthetic,val
+data/synthetic/images/val/2d878bf1fa225f16_00.png,হবিগঞ্জ-ড ১০-৩৬১৯,bangla,bn_district_one_line,2d878bf1fa225f16,synthetic,val
+data/synthetic/images/val/2e0ee2b6ccd0685c_00.png,PANCHAGARH-THA 11-8507,english,en_district_two_line,2e0ee2b6ccd0685c,synthetic,val
+data/synthetic/images/val/2e204df558b12885_00.png,NAOGAON-BA 95-8086,english,en_district_two_line,2e204df558b12885,synthetic,val
+data/synthetic/images/val/2e7f2efcf486431d_00.png,নোয়াখালী-ফ ৭০-২৯৫৪,bangla,bn_district_two_line,2e7f2efcf486431d,synthetic,val
+data/synthetic/images/val/2ed170ea58f18852_00.png,চুয়াডাঙ্গা-শ ৫৫-৩৬৫৫,bangla,bn_district_one_line,2ed170ea58f18852,synthetic,val
+data/synthetic/images/val/31cc3b80e54a2160_00.png,BARISHAL-BA 80-6879,english,en_district_one_line,31cc3b80e54a2160,synthetic,val
+data/synthetic/images/val/33f5c77812484844_00.png,হবিগঞ্জ-চ ৫০-৬৬২৮,bangla,bn_district_two_line,33f5c77812484844,synthetic,val
+data/synthetic/images/val/34788839625eb995_00.png,ঠাকুরগাঁও-খ ৩২-৮৩৯৭,bangla,bn_district_two_line,34788839625eb995,synthetic,val
+data/synthetic/images/val/35330651f7b5a855_00.png,ঢাকা মেট্রো-ল ৪৬-৫৯৯৬,bangla,bn_metro_two_line,35330651f7b5a855,synthetic,val
+data/synthetic/images/val/369ac5d93b198a42_00.png,ঝালকাঠি-ব ৩০-৫০৫০,bangla,bn_district_two_line,369ac5d93b198a42,synthetic,val
+data/synthetic/images/val/36b7d4da68857cb9_00.png,NAOGAON-DA 52-2372,english,en_district_two_line,36b7d4da68857cb9,synthetic,val
+data/synthetic/images/val/36e62c1c9ebdb3e5_00.png,সিরাজগঞ্জ-ঠ ১৬-৮০৫৫,bangla,bn_district_two_line,36e62c1c9ebdb3e5,synthetic,val
+data/synthetic/images/val/371f7ba65e76cb52_00.png,গোপালগঞ্জ-য ৬০-৫৮৩৬,bangla,bn_district_two_line,371f7ba65e76cb52,synthetic,val
+data/synthetic/images/val/37c80a63a26f77b0_00.png,DHAKA METRO-SHA 92-9561,english,en_metro_one_line,37c80a63a26f77b0,synthetic,val
+data/synthetic/images/val/38465c21d0b61358_00.png,হবিগঞ্জ-ল ৫৮-৪৪৩১,bangla,bn_district_two_line,38465c21d0b61358,synthetic,val
+data/synthetic/images/val/3862dc05ab21363e_00.png,নারায়ণগঞ্জ-খ ৭১-০০৬৪,bangla,bn_district_one_line,3862dc05ab21363e,synthetic,val
+data/synthetic/images/val/399fe4b31ca2211f_00.png,MEHERPUR-DA 78-7211,english,en_district_two_line,399fe4b31ca2211f,synthetic,val
+data/synthetic/images/val/39aac3db1565fd40_00.png,ঢাকা-ন ৫৩-৫০০৮,bangla,bn_district_one_line,39aac3db1565fd40,synthetic,val
+data/synthetic/images/val/39d2b2a7dc745ddd_00.png,চুয়াডাঙ্গা-ছ ৫০-০৯৮১,bangla,bn_district_two_line,39d2b2a7dc745ddd,synthetic,val
+data/synthetic/images/val/3a9ec6cfaad60bbe_00.png,শেরপুর-ছ ৭৯-৫০৯৪,bangla,bn_district_one_line,3a9ec6cfaad60bbe,synthetic,val
+data/synthetic/images/val/3b653f3ca1bc931f_00.png,মানিকগঞ্জ-ক ৮৮-৫৯৪৪,bangla,bn_district_two_line,3b653f3ca1bc931f,synthetic,val
+data/synthetic/images/val/3baf906d66ea128c_00.png,98-6126,english,en_numeric,3baf906d66ea128c,synthetic,val
+data/synthetic/images/val/3c79045f1c6b346d_00.png,সুনামগঞ্জ-হ ৯৮-৭৪০০,bangla,bn_district_two_line,3c79045f1c6b346d,synthetic,val
+data/synthetic/images/val/3c7a96b8554f6890_00.png,হবিগঞ্জ-ক ৮৫-৯৬৮৩,bangla,bn_district_one_line,3c7a96b8554f6890,synthetic,val
+data/synthetic/images/val/3cbd255af7f030c7_00.png,গোপালগঞ্জ-ম ১৭-৬৫৮৯,bangla,bn_district_one_line,3cbd255af7f030c7,synthetic,val
+data/synthetic/images/val/3d7b15a9ced796e3_00.png,পটুয়াখালী-ক ৯৭-৪৫৪৫,bangla,bn_district_two_line,3d7b15a9ced796e3,synthetic,val
+data/synthetic/images/val/3d8d43e8b0f04433_00.png,SHARIATPUR-SA 22-0200,english,en_district_two_line,3d8d43e8b0f04433,synthetic,val
+data/synthetic/images/val/3dbc9ab89564f8dd_00.png,CHANDPUR-THA 20-0762,english,en_district_one_line,3dbc9ab89564f8dd,synthetic,val
+data/synthetic/images/val/3eed83995a0a024a_00.png,পাবনা-স ৫৫-৪০৯৯,bangla,bn_district_one_line,3eed83995a0a024a,synthetic,val
+data/synthetic/images/val/3f3fba8789d629e6_00.png,CUMILLA-BA 17-0255,english,en_district_two_line,3f3fba8789d629e6,synthetic,val
+data/synthetic/images/val/403aa7b7195209a5_00.png,SHARIATPUR-GA 11-6731,english,en_district_two_line,403aa7b7195209a5,synthetic,val
+data/synthetic/images/val/40c622577e60f5ee_00.png,JHENAIDAH-DHA 81-4703,english,en_district_one_line,40c622577e60f5ee,synthetic,val
+data/synthetic/images/val/4249c98777edd42d_00.png,ফেনী-ঠ ১২-৯৬৯৬,bangla,bn_district_two_line,4249c98777edd42d,synthetic,val
+data/synthetic/images/val/4326c7951f429b45_00.png,সুনামগঞ্জ-ফ ৬৪-৯০৫৭,bangla,bn_district_two_line,4326c7951f429b45,synthetic,val
+data/synthetic/images/val/43f7bc3104556227_00.png,ময়মনসিংহ-গ ৯৫-৮৩২৯,bangla,bn_district_one_line,43f7bc3104556227,synthetic,val
+data/synthetic/images/val/442fb188804825cf_00.png,মানিকগঞ্জ-ব ৫৮-৮৮৪৪,bangla,bn_district_two_line,442fb188804825cf,synthetic,val
+data/synthetic/images/val/44a0ad475bb8e9b7_00.png,BOGURA-NA 49-9201,english,en_district_one_line,44a0ad475bb8e9b7,synthetic,val
+data/synthetic/images/val/4533ee24ee720773_00.png,মুন্সিগঞ্জ-চ ৩৫-৬২০৯,bangla,bn_district_two_line,4533ee24ee720773,synthetic,val
+data/synthetic/images/val/45ce84c53047db95_00.png,মানিকগঞ্জ-ণ ৪২-৭৬৩৮,bangla,bn_district_two_line,45ce84c53047db95,synthetic,val
+data/synthetic/images/val/478acadada5999d9_00.png,ঢাকা-শ ৯০-৪১৭৭,bangla,bn_district_one_line,478acadada5999d9,synthetic,val
+data/synthetic/images/val/47cca63152333131_00.png,ঢাকা মেট্রো-ড ৩৯-৫৬০৫,bangla,bn_metro_two_line,47cca63152333131,synthetic,val
+data/synthetic/images/val/48839dae6a8ac345_00.png,LALMONIRHAT-CHHA 51-6076,english,en_district_one_line,48839dae6a8ac345,synthetic,val
+data/synthetic/images/val/48a84f7a3f0e9749_00.png,কুষ্টিয়া-ঘ ২৪-১৩৭০,bangla,bn_district_one_line,48a84f7a3f0e9749,synthetic,val
+data/synthetic/images/val/4970829410a48c31_00.png,চুয়াডাঙ্গা-চ ৭৩-০৩৪১,bangla,bn_district_two_line,4970829410a48c31,synthetic,val
+data/synthetic/images/val/49a38633f67cfd4e_00.png,কুড়িগ্রাম-ছ ৩৮-২৭৬৭,bangla,bn_district_two_line,49a38633f67cfd4e,synthetic,val
+data/synthetic/images/val/49d79aa5c845024c_00.png,বরিশাল মেট্রো-চ ৯১-৫৮৮২,bangla,bn_metro_two_line,49d79aa5c845024c,synthetic,val
+data/synthetic/images/val/4a11c3f105e4e565_00.png,FENI-BA 19-5895,english,en_district_one_line,4a11c3f105e4e565,synthetic,val
+data/synthetic/images/val/4acea7acccc33bbf_00.png,সুনামগঞ্জ-থ ৩২-৫৫৮৮,bangla,bn_district_two_line,4acea7acccc33bbf,synthetic,val
+data/synthetic/images/val/4b271a5d06b9834e_00.png,JAMALPUR-RA 46-4367,english,en_district_one_line,4b271a5d06b9834e,synthetic,val
+data/synthetic/images/val/4bca2288844f1d73_00.png,BAGERHAT-PA 76-0737,english,en_district_one_line,4bca2288844f1d73,synthetic,val
+data/synthetic/images/val/4c12ef44df4d964b_00.png,BANDARBAN-DA 61-4582,english,en_district_two_line,4c12ef44df4d964b,synthetic,val
+data/synthetic/images/val/4c1915954a41cd19_00.png,CUMILLA-NA 57-2481,english,en_district_two_line,4c1915954a41cd19,synthetic,val
+data/synthetic/images/val/4cbcdc791236ab92_00.png,CHANDPUR-PA 86-6816,english,en_district_two_line,4cbcdc791236ab92,synthetic,val
+data/synthetic/images/val/4f175a06f6102fca_00.png,নরসিংদী-ন ৬৪-৯৩৩৩,bangla,bn_district_one_line,4f175a06f6102fca,synthetic,val
+data/synthetic/images/val/4f2c7daae39ecdb9_00.png,RAJBARI-LA 48-3710,english,en_district_one_line,4f2c7daae39ecdb9,synthetic,val
+data/synthetic/images/val/4f37463fbb911f32_00.png,মাদারীপুর-ব ২২-৩৩৮৩,bangla,bn_district_one_line,4f37463fbb911f32,synthetic,val
+data/synthetic/images/val/4f6101e005c59e2c_00.png,শরীয়তপুর-ঝ ৯৪-৩২০৩,bangla,bn_district_one_line,4f6101e005c59e2c,synthetic,val
+data/synthetic/images/val/4fe9ffda87e3ed91_00.png,গোপালগঞ্জ-ব ২৫-৩৬৪১,bangla,bn_district_one_line,4fe9ffda87e3ed91,synthetic,val
+data/synthetic/images/val/502f7f3fb30c4e97_00.png,রংপুর-র ১৬-২২৭৩,bangla,bn_district_one_line,502f7f3fb30c4e97,synthetic,val
+data/synthetic/images/val/50f3e58c39421180_00.png,RAJBARI-THA 89-6060,english,en_district_one_line,50f3e58c39421180,synthetic,val
+data/synthetic/images/val/5203ef91b9a19f2e_00.png,নাটোর-ব ১৫-৭৫৪১,bangla,bn_district_one_line,5203ef91b9a19f2e,synthetic,val
+data/synthetic/images/val/52cfd041a0c78551_00.png,যশোর-খ ১৪-৬৬৩৩,bangla,bn_district_two_line,52cfd041a0c78551,synthetic,val
+data/synthetic/images/val/53ccad97e4022665_00.png,চাঁপাইনবাবগঞ্জ-ন ৯১-৯৮৯৬,bangla,bn_district_one_line,53ccad97e4022665,synthetic,val
+data/synthetic/images/val/54162e1d3903fc6b_00.png,মাদারীপুর-স ৫৪-৮৬৩২,bangla,bn_district_one_line,54162e1d3903fc6b,synthetic,val
+data/synthetic/images/val/5450af70f80b98ad_00.png,MOULVIBAZAR-LA 59-2706,english,en_district_two_line,5450af70f80b98ad,synthetic,val
+data/synthetic/images/val/54ccd72b6156d771_00.png,বরগুনা-ট ১৩-৬২২৫,bangla,bn_district_one_line,54ccd72b6156d771,synthetic,val
+data/synthetic/images/val/55635000a0e7ee62_00.png,RANGPUR-THA 40-8868,english,en_district_two_line,55635000a0e7ee62,synthetic,val
+data/synthetic/images/val/5692fd3e9c6602d7_00.png,৮৭-৩২৫৯,bangla,bn_numeric,5692fd3e9c6602d7,synthetic,val
+data/synthetic/images/val/570b5f4c01526c5e_00.png,রাজবাড়ী-জ ৯৭-৪৯৪৬,bangla,bn_district_one_line,570b5f4c01526c5e,synthetic,val
+data/synthetic/images/val/588c2952fb55b261_00.png,নড়াইল-ম ৭৮-৫৪৫৫,bangla,bn_district_one_line,588c2952fb55b261,synthetic,val
+data/synthetic/images/val/58dd088c66031056_00.png,ফরিদপুর-ভ ৩১-৮৫৫৭,bangla,bn_district_one_line,58dd088c66031056,synthetic,val
+data/synthetic/images/val/59e3f19705cd1ed6_00.png,৭৮-৩৩২৯,bangla,bn_numeric,59e3f19705cd1ed6,synthetic,val
+data/synthetic/images/val/5a3ccc7b27904575_00.png,শেরপুর-ধ ৮৬-৩৪৩৬,bangla,bn_district_two_line,5a3ccc7b27904575,synthetic,val
+data/synthetic/images/val/5a7312e00a8c529b_00.png,খাগড়াছড়ি-ঢ ৭৯-৭১৫৮,bangla,bn_district_two_line,5a7312e00a8c529b,synthetic,val
+data/synthetic/images/val/5b617b162164bef2_00.png,MAGURA-SHA 73-6115,english,en_district_two_line,5b617b162164bef2,synthetic,val
+data/synthetic/images/val/5b86318c9520c676_00.png,KHAGRACHHARI-THA 43-4179,english,en_district_one_line,5b86318c9520c676,synthetic,val
+data/synthetic/images/val/5bab9bc22ad31a2e_00.png,বরিশাল মেট্রো-ড ৭৪-৬২৩৫,bangla,bn_metro_one_line,5bab9bc22ad31a2e,synthetic,val
+data/synthetic/images/val/5bec5dae485e61d1_00.png,পিরোজপুর-ঘ ৩২-৩৯৬০,bangla,bn_district_one_line,5bec5dae485e61d1,synthetic,val
+data/synthetic/images/val/5d5ff9cf8bd9a177_00.png,GOPALGANJ-BHA 80-7718,english,en_district_two_line,5d5ff9cf8bd9a177,synthetic,val
+data/synthetic/images/val/5da2332c5e9a304b_00.png,DHAKA METRO-DHA 86-3640,english,en_metro_two_line,5da2332c5e9a304b,synthetic,val
+data/synthetic/images/val/5db041468157dc7d_00.png,নওগাঁ-জ ৬৫-০৮৯৮,bangla,bn_district_two_line,5db041468157dc7d,synthetic,val
+data/synthetic/images/val/5e8d1a6154a3071a_00.png,MOULVIBAZAR-BA 76-3060,english,en_district_two_line,5e8d1a6154a3071a,synthetic,val
+data/synthetic/images/val/5f55b99d066f48ce_00.png,BOGURA-JHA 42-0198,english,en_district_two_line,5f55b99d066f48ce,synthetic,val
+data/synthetic/images/val/5fd26446e9bc7abf_00.png,24-5617,english,en_numeric,5fd26446e9bc7abf,synthetic,val
+data/synthetic/images/val/6022b9b9b03591d4_00.png,ভোলা-ড ৯৯-৫৪৮২,bangla,bn_district_two_line,6022b9b9b03591d4,synthetic,val
+data/synthetic/images/val/6069d5ecf8386f38_00.png,গাজীপুর-থ ৭৬-৩১৭০,bangla,bn_district_two_line,6069d5ecf8386f38,synthetic,val
+data/synthetic/images/val/60eb4341b2c13282_00.png,TANGAIL-TA 54-9472,english,en_district_two_line,60eb4341b2c13282,synthetic,val
+data/synthetic/images/val/611c8c767675653c_00.png,রাজবাড়ী-ণ ৫৬-৬৯৪২,bangla,bn_district_one_line,611c8c767675653c,synthetic,val
+data/synthetic/images/val/61283dafcf5b0499_00.png,২৬-০৭৪০,bangla,bn_numeric,61283dafcf5b0499,synthetic,val
+data/synthetic/images/val/613ab486dcdaa91f_00.png,সুনামগঞ্জ-গ ৯৭-০৮৩১,bangla,bn_district_two_line,613ab486dcdaa91f,synthetic,val
+data/synthetic/images/val/63af614406ee8fbb_00.png,বগুড়া-দ ৯৭-৩৩৭৫,bangla,bn_district_two_line,63af614406ee8fbb,synthetic,val
+data/synthetic/images/val/64b991df9e0bd7f1_00.png,PATUAKHALI-JA 57-0529,english,en_district_one_line,64b991df9e0bd7f1,synthetic,val
+data/synthetic/images/val/64bf5707f16bc7e0_00.png,DINAJPUR-CHHA 39-3488,english,en_district_one_line,64bf5707f16bc7e0,synthetic,val
+data/synthetic/images/val/669c433c76e20210_00.png,মাদারীপুর-ত ৬৪-১৩৫৭,bangla,bn_district_one_line,669c433c76e20210,synthetic,val
+data/synthetic/images/val/6700246a13a952ab_00.png,৩৩-২২৭০,bangla,bn_numeric,6700246a13a952ab,synthetic,val
+data/synthetic/images/val/6748f8ff3105af54_00.png,25-5819,english,en_numeric,6748f8ff3105af54,synthetic,val
+data/synthetic/images/val/677a7f433cbf9f6a_00.png,জয়পুরহাট-য ৮২-৭১৩২,bangla,bn_district_two_line,677a7f433cbf9f6a,synthetic,val
+data/synthetic/images/val/67b12056e48474a0_00.png,ফরিদপুর-ত ৫৩-৯৬৭৫,bangla,bn_district_one_line,67b12056e48474a0,synthetic,val
+data/synthetic/images/val/67b3735b1f47da7a_00.png,চাঁদপুর-ভ ৮০-০৪১০,bangla,bn_district_two_line,67b3735b1f47da7a,synthetic,val
+data/synthetic/images/val/67b437ce0e156101_00.png,বগুড়া-খ ৮৭-৩৪৩৮,bangla,bn_district_two_line,67b437ce0e156101,synthetic,val
+data/synthetic/images/val/67c849b1da61f9fd_00.png,CHAPAINAWABGANJ-GHA 20-2612,english,en_district_two_line,67c849b1da61f9fd,synthetic,val
+data/synthetic/images/val/67d2e9a51f149539_00.png,চট্টগ্রাম-ন ৭৯-৭৬৪১,bangla,bn_district_one_line,67d2e9a51f149539,synthetic,val
+data/synthetic/images/val/69f36f569e75ba4d_00.png,RAJBARI-GA 22-0490,english,en_district_one_line,69f36f569e75ba4d,synthetic,val
+data/synthetic/images/val/6a3670eb44af889c_00.png,হবিগঞ্জ-ণ ৩৫-৩১৬৩,bangla,bn_district_two_line,6a3670eb44af889c,synthetic,val
+data/synthetic/images/val/6af36ae835265b5b_00.png,চট্টগ্রাম মেট্রো-ন ১৬-৩৫৪৩,bangla,bn_metro_one_line,6af36ae835265b5b,synthetic,val
+data/synthetic/images/val/6bb68a2bd5f12754_00.png,লালমনিরহাট-ণ ৪২-৮৮৮৫,bangla,bn_district_one_line,6bb68a2bd5f12754,synthetic,val
+data/synthetic/images/val/6d732a6b254f81e4_00.png,খাগড়াছড়ি-ধ ৬৩-০১৭৪,bangla,bn_district_two_line,6d732a6b254f81e4,synthetic,val
+data/synthetic/images/val/6f37aaf07293f410_00.png,বগুড়া-ভ ৫৫-৭৩৮৪,bangla,bn_district_one_line,6f37aaf07293f410,synthetic,val
+data/synthetic/images/val/6f4618205d431b5f_00.png,GOPALGANJ-CHA 18-4111,english,en_district_two_line,6f4618205d431b5f,synthetic,val
+data/synthetic/images/val/6f7afe6ec097a896_00.png,PIROJPUR-DHA 97-2581,english,en_district_two_line,6f7afe6ec097a896,synthetic,val
+data/synthetic/images/val/6fe98763939421f3_00.png,বরগুনা-ণ ৮০-৩৮৮৮,bangla,bn_district_two_line,6fe98763939421f3,synthetic,val
+data/synthetic/images/val/711948e2219efa49_00.png,পিরোজপুর-ন ২০-২০৭৫,bangla,bn_district_one_line,711948e2219efa49,synthetic,val
+data/synthetic/images/val/724327657405aaac_00.png,মেহেরপুর-ভ ২০-২৮০৭,bangla,bn_district_two_line,724327657405aaac,synthetic,val
+data/synthetic/images/val/736983d84a5c5a19_00.png,MANIKGANJ-DA 96-6890,english,en_district_one_line,736983d84a5c5a19,synthetic,val
+data/synthetic/images/val/73afc9374b23ab51_00.png,মাগুরা-ঘ ৪৪-৩৭৮২,bangla,bn_district_two_line,73afc9374b23ab51,synthetic,val
+data/synthetic/images/val/73cc40012e040819_00.png,96-8849,english,en_numeric,73cc40012e040819,synthetic,val
+data/synthetic/images/val/74dd178a6ae07c92_00.png,কুড়িগ্রাম-দ ৯৯-২২৩৬,bangla,bn_district_two_line,74dd178a6ae07c92,synthetic,val
+data/synthetic/images/val/7505344ea0dc1523_00.png,20-7314,english,en_numeric,7505344ea0dc1523,synthetic,val
+data/synthetic/images/val/750ba66ef72fa5b1_00.png,NETROKONA-NA 93-5777,english,en_district_one_line,750ba66ef72fa5b1,synthetic,val
+data/synthetic/images/val/75786ebcc530a924_00.png,জামালপুর-দ ৫১-৭৪৬০,bangla,bn_district_two_line,75786ebcc530a924,synthetic,val
+data/synthetic/images/val/75eb6e2847692edc_00.png,ফরিদপুর-ত ৩৫-১৩৩৯,bangla,bn_district_one_line,75eb6e2847692edc,synthetic,val
+data/synthetic/images/val/76fda82e7891d9e9_00.png,মাদারীপুর-হ ৩৭-৯৭৭০,bangla,bn_district_two_line,76fda82e7891d9e9,synthetic,val
+data/synthetic/images/val/77904c517c2f1cac_00.png,লক্ষ্মীপুর-ঝ ১৯-৬২৪১,bangla,bn_district_two_line,77904c517c2f1cac,synthetic,val
+data/synthetic/images/val/77f45fdd914e5bdd_00.png,খাগড়াছড়ি-ঘ ৮৫-১৬০৮,bangla,bn_district_one_line,77f45fdd914e5bdd,synthetic,val
+data/synthetic/images/val/783c197f31ec332f_00.png,গাইবান্ধা-ক ১০-৬০৪৯,bangla,bn_district_two_line,783c197f31ec332f,synthetic,val
+data/synthetic/images/val/787917a9f81c7da5_00.png,ফেনী-ফ ৩৬-৪৮৬৬,bangla,bn_district_one_line,787917a9f81c7da5,synthetic,val
+data/synthetic/images/val/7a9a07265488f6e1_00.png,নাটোর-ফ ৬৯-২৪৩৬,bangla,bn_district_one_line,7a9a07265488f6e1,synthetic,val
+data/synthetic/images/val/7ac7d039c43f9078_00.png,LAKSHMIPUR-LA 79-2249,english,en_district_two_line,7ac7d039c43f9078,synthetic,val
+data/synthetic/images/val/7bd56622021a59c2_00.png,LAKSHMIPUR-THA 67-9830,english,en_district_one_line,7bd56622021a59c2,synthetic,val
+data/synthetic/images/val/7c012f4169d76c3f_00.png,মেহেরপুর-ন ৬৩-৮৬৪৪,bangla,bn_district_two_line,7c012f4169d76c3f,synthetic,val
+data/synthetic/images/val/7c06160f90a27789_00.png,NOAKHALI-KHA 89-6610,english,en_district_two_line,7c06160f90a27789,synthetic,val
+data/synthetic/images/val/7d6ac9ad47f777ca_00.png,পটুয়াখালী-ঠ ৬০-৩৩৫৭,bangla,bn_district_one_line,7d6ac9ad47f777ca,synthetic,val
+data/synthetic/images/val/7dddbbd7aeb42096_00.png,COXBAZAR-LA 88-4398,english,en_district_two_line,7dddbbd7aeb42096,synthetic,val
+data/synthetic/images/val/7e209bcc553e100c_00.png,NARSINGDI-BA 59-8936,english,en_district_two_line,7e209bcc553e100c,synthetic,val
+data/synthetic/images/val/800d225778ef5adb_00.png,পটুয়াখালী-র ২৯-৬২২২,bangla,bn_district_one_line,800d225778ef5adb,synthetic,val
+data/synthetic/images/val/80511c9b6cb15ba9_00.png,PABNA-NA 89-0355,english,en_district_two_line,80511c9b6cb15ba9,synthetic,val
+data/synthetic/images/val/81499eb2b44fa1f7_00.png,FARIDPUR-SA 62-7038,english,en_district_two_line,81499eb2b44fa1f7,synthetic,val
+data/synthetic/images/val/820719ae73447df6_00.png,ফরিদপুর-স ৯১-৫৪১১,bangla,bn_district_two_line,820719ae73447df6,synthetic,val
+data/synthetic/images/val/8326fdc99759e336_00.png,পাবনা-চ ৪১-৮৩৩৬,bangla,bn_district_one_line,8326fdc99759e336,synthetic,val
+data/synthetic/images/val/84c333d00dd06645_00.png,কিশোরগঞ্জ-ম ৯৫-৯৩৬১,bangla,bn_district_one_line,84c333d00dd06645,synthetic,val
+data/synthetic/images/val/868359fcfebeef52_00.png,72-0044,english,en_numeric,868359fcfebeef52,synthetic,val
+data/synthetic/images/val/86e2ed6d2f78611d_00.png,খুলনা-য ১৩-৫২৫৪,bangla,bn_district_one_line,86e2ed6d2f78611d,synthetic,val
+data/synthetic/images/val/8771a2254b229315_00.png,বরিশাল মেট্রো-ন ৭১-৪৫৫৯,bangla,bn_metro_one_line,8771a2254b229315,synthetic,val
+data/synthetic/images/val/889aecabc005faef_00.png,নারায়ণগঞ্জ-হ ৩৮-১৮৯৩,bangla,bn_district_two_line,889aecabc005faef,synthetic,val
+data/synthetic/images/val/88ddd222f4a0e2b7_00.png,লক্ষ্মীপুর-জ ৫৯-৭৫৪৯,bangla,bn_district_two_line,88ddd222f4a0e2b7,synthetic,val
+data/synthetic/images/val/8974198c81000949_00.png,৪৫-৫২৯৭,bangla,bn_numeric,8974198c81000949,synthetic,val
+data/synthetic/images/val/8a413d0c2d0056c2_00.png,বরগুনা-ম ৬২-৭৯৮২,bangla,bn_district_two_line,8a413d0c2d0056c2,synthetic,val
+data/synthetic/images/val/8a8e99dc51607639_00.png,নারায়ণগঞ্জ-ল ১৫-১৩৪৮,bangla,bn_district_two_line,8a8e99dc51607639,synthetic,val
+data/synthetic/images/val/8a94c2c21bdcadcd_00.png,LALMONIRHAT-SA 94-1496,english,en_district_one_line,8a94c2c21bdcadcd,synthetic,val
+data/synthetic/images/val/8bd0e7c1ff03f95f_00.png,নেত্রকোণা-হ ৩৪-৮৮২৩,bangla,bn_district_one_line,8bd0e7c1ff03f95f,synthetic,val
+data/synthetic/images/val/8c4d796dc9f2ff3b_00.png,শরীয়তপুর-স ৭৯-৬৪০৬,bangla,bn_district_one_line,8c4d796dc9f2ff3b,synthetic,val
+data/synthetic/images/val/8d7be59931a168f3_00.png,KHAGRACHHARI-LA 28-1856,english,en_district_two_line,8d7be59931a168f3,synthetic,val
+data/synthetic/images/val/8d870a17dfb10664_00.png,গাজীপুর-ন ১৮-৯৬৪১,bangla,bn_district_two_line,8d870a17dfb10664,synthetic,val
+data/synthetic/images/val/8e2384e4c84e46da_00.png,MYMENSINGH METRO-BHA 52-5047,english,en_metro_two_line,8e2384e4c84e46da,synthetic,val
+data/synthetic/images/val/8e45e47196f853a0_00.png,30-1133,english,en_numeric,8e45e47196f853a0,synthetic,val
+data/synthetic/images/val/8ef9da0490c0ca47_00.png,কুষ্টিয়া-ক ৪৪-৯৯৭০,bangla,bn_district_two_line,8ef9da0490c0ca47,synthetic,val
+data/synthetic/images/val/8f01a5a9847939da_00.png,কুষ্টিয়া-থ ৩৫-৪৩০৬,bangla,bn_district_one_line,8f01a5a9847939da,synthetic,val
+data/synthetic/images/val/8f3518346b76912e_00.png,গাজীপুর-প ৪৩-১৩৬৩,bangla,bn_district_two_line,8f3518346b76912e,synthetic,val
+data/synthetic/images/val/8f8b37d55d37d641_00.png,CHUADANGA-BA 81-4185,english,en_district_one_line,8f8b37d55d37d641,synthetic,val
+data/synthetic/images/val/8fa010ae7577f882_00.png,কুমিল্লা-জ ১৫-৫৯৯৯,bangla,bn_district_two_line,8fa010ae7577f882,synthetic,val
+data/synthetic/images/val/90612e72db9c289f_00.png,79-8424,english,en_numeric,90612e72db9c289f,synthetic,val
+data/synthetic/images/val/9061a9f576075616_00.png,চাঁপাইনবাবগঞ্জ-ন ৩৯-৩৭০৩,bangla,bn_district_two_line,9061a9f576075616,synthetic,val
+data/synthetic/images/val/9083872e59817854_00.png,FENI-MA 32-2329,english,en_district_two_line,9083872e59817854,synthetic,val
+data/synthetic/images/val/9087f5d55105a341_00.png,ঝালকাঠি-ম ৭৩-৭৭৯৫,bangla,bn_district_two_line,9087f5d55105a341,synthetic,val
+data/synthetic/images/val/909c8d862bad7dab_00.png,টাঙ্গাইল-য ৫২-৬৮৬২,bangla,bn_district_one_line,909c8d862bad7dab,synthetic,val
+data/synthetic/images/val/916b54039f4c7c42_00.png,ভোলা-ড ৭১-৭১৯৬,bangla,bn_district_two_line,916b54039f4c7c42,synthetic,val
+data/synthetic/images/val/92424a63496c548e_00.png,কুষ্টিয়া-চ ১৬-৭৯৪৫,bangla,bn_district_one_line,92424a63496c548e,synthetic,val
+data/synthetic/images/val/92bd8e9ff03d1024_00.png,ফরিদপুর-ঢ ৪৩-৫৪৪৮,bangla,bn_district_two_line,92bd8e9ff03d1024,synthetic,val
+data/synthetic/images/val/92f49ddb7f25330b_00.png,পিরোজপুর-হ ৫৮-৪৪৫৮,bangla,bn_district_one_line,92f49ddb7f25330b,synthetic,val
+data/synthetic/images/val/93433f814871dba9_00.png,চাঁদপুর-ব ২৯-৮২৬২,bangla,bn_district_two_line,93433f814871dba9,synthetic,val
+data/synthetic/images/val/942eb9eddabfdaf2_00.png,কিশোরগঞ্জ-ন ৯১-৪৫৪০,bangla,bn_district_two_line,942eb9eddabfdaf2,synthetic,val
+data/synthetic/images/val/956f3f7d2f587209_00.png,পটুয়াখালী-স ৯৮-২১২৩,bangla,bn_district_one_line,956f3f7d2f587209,synthetic,val
+data/synthetic/images/val/957a6974f95dd205_00.png,বগুড়া-ফ ৭৭-৮৬১৮,bangla,bn_district_one_line,957a6974f95dd205,synthetic,val
+data/synthetic/images/val/95dd22813b455d15_00.png,পটুয়াখালী-ত ৭৭-৪৮২৫,bangla,bn_district_two_line,95dd22813b455d15,synthetic,val
+data/synthetic/images/val/95fc44b030881ebe_00.png,ঠাকুরগাঁও-ল ৬৪-৩৭৮৫,bangla,bn_district_one_line,95fc44b030881ebe,synthetic,val
+data/synthetic/images/val/961aaf965167788f_00.png,কুমিল্লা-গ ৪৪-৬১৬৯,bangla,bn_district_two_line,961aaf965167788f,synthetic,val
+data/synthetic/images/val/96ab2ad85d6cc75b_00.png,কুমিল্লা-য ৭২-৯০০৭,bangla,bn_district_two_line,96ab2ad85d6cc75b,synthetic,val
+data/synthetic/images/val/9708b31b26e03e42_00.png,SIRAJGANJ-SHA 48-3391,english,en_district_two_line,9708b31b26e03e42,synthetic,val
+data/synthetic/images/val/98dddd9d35deb234_00.png,72-9044,english,en_numeric,98dddd9d35deb234,synthetic,val
+data/synthetic/images/val/98edbaada75c9ad2_00.png,চুয়াডাঙ্গা-ণ ৩৮-৭২৫৯,bangla,bn_district_one_line,98edbaada75c9ad2,synthetic,val
+data/synthetic/images/val/9985db01dd5f2af0_00.png,মাগুরা-র ৮২-৩০৩৪,bangla,bn_district_two_line,9985db01dd5f2af0,synthetic,val
+data/synthetic/images/val/99cbcba0884ec0c8_00.png,CHANDPUR-FA 29-6459,english,en_district_two_line,99cbcba0884ec0c8,synthetic,val
+data/synthetic/images/val/9a0049f5a79f7f5a_00.png,রংপুর-শ ৩৯-৬৩৮৩,bangla,bn_district_one_line,9a0049f5a79f7f5a,synthetic,val
+data/synthetic/images/val/9a523c9c56cb74fb_00.png,দিনাজপুর-ছ ২৭-৩২৯৮,bangla,bn_district_one_line,9a523c9c56cb74fb,synthetic,val
+data/synthetic/images/val/9a758da24c248256_00.png,শরীয়তপুর-ণ ২২-৪১৮৭,bangla,bn_district_two_line,9a758da24c248256,synthetic,val
+data/synthetic/images/val/9ab38b982951b8f5_00.png,চাঁদপুর-ঘ ২৫-২৫৭২,bangla,bn_district_two_line,9ab38b982951b8f5,synthetic,val
+data/synthetic/images/val/9bd179c63201a6bd_00.png,ময়মনসিংহ মেট্রো-ঘ ৭৭-৭২৬৬,bangla,bn_metro_two_line,9bd179c63201a6bd,synthetic,val
+data/synthetic/images/val/9cb55d1bf455ba83_00.png,ফরিদপুর-প ৩২-০০৭১,bangla,bn_district_two_line,9cb55d1bf455ba83,synthetic,val
+data/synthetic/images/val/9cc1a1ad3007df28_00.png,মাদারীপুর-ঢ ৭৬-৪৬৯০,bangla,bn_district_two_line,9cc1a1ad3007df28,synthetic,val
+data/synthetic/images/val/9df4218dffd6d926_00.png,বগুড়া-র ৯০-৩২০৫,bangla,bn_district_two_line,9df4218dffd6d926,synthetic,val
+data/synthetic/images/val/9eb1bff199be3d5a_00.png,মৌলভীবাজার-ক ৪০-০৯৯১,bangla,bn_district_two_line,9eb1bff199be3d5a,synthetic,val
+data/synthetic/images/val/9f601afb064867a4_00.png,BRAHMANBARIA-RA 62-1571,english,en_district_one_line,9f601afb064867a4,synthetic,val
+data/synthetic/images/val/9f9ce77610b22cc1_00.png,ঝালকাঠি-গ ৫০-২১৯০,bangla,bn_district_one_line,9f9ce77610b22cc1,synthetic,val
+data/synthetic/images/val/a04ea023ccf5adea_00.png,সুনামগঞ্জ-ণ ৯৬-১০৯৫,bangla,bn_district_two_line,a04ea023ccf5adea,synthetic,val
+data/synthetic/images/val/a09f8f4d24d56f8e_00.png,নওগাঁ-ত ৩৭-৪০১৫,bangla,bn_district_two_line,a09f8f4d24d56f8e,synthetic,val
+data/synthetic/images/val/a13163b77d18ba7e_00.png,HABIGANJ-MA 27-9420,english,en_district_one_line,a13163b77d18ba7e,synthetic,val
+data/synthetic/images/val/a165ce35d962326c_00.png,সিলেট মেট্রো-ছ ১৪-৯৭৯০,bangla,bn_metro_one_line,a165ce35d962326c,synthetic,val
+data/synthetic/images/val/a2d7902d078a8910_00.png,সিরাজগঞ্জ-ন ১৫-৩৭৫৭,bangla,bn_district_two_line,a2d7902d078a8910,synthetic,val
+data/synthetic/images/val/a5c1897e2f75e162_00.png,গাইবান্ধা-ঢ ৮১-৮৫০০,bangla,bn_district_two_line,a5c1897e2f75e162,synthetic,val
+data/synthetic/images/val/a64ef8dcf79567bc_00.png,যশোর-ল ১৯-৭৭০০,bangla,bn_district_one_line,a64ef8dcf79567bc,synthetic,val
+data/synthetic/images/val/a8eb6c9478937ea9_00.png,চাঁপাইনবাবগঞ্জ-দ ১৮-১৪৮৩,bangla,bn_district_one_line,a8eb6c9478937ea9,synthetic,val
+data/synthetic/images/val/aaa1bcf2e5a7893f_00.png,পঞ্চগড়-ল ৭৩-৯৯০৩,bangla,bn_district_two_line,aaa1bcf2e5a7893f,synthetic,val
+data/synthetic/images/val/ada697ec146333cd_00.png,HABIGANJ-GA 85-4899,english,en_district_two_line,ada697ec146333cd,synthetic,val
+data/synthetic/images/val/ae8443b0afb5b5ce_00.png,যশোর-ঘ ৫৫-১৯০৫,bangla,bn_district_two_line,ae8443b0afb5b5ce,synthetic,val
+data/synthetic/images/val/b1794c98fe29e572_00.png,মুন্সিগঞ্জ-ছ ৫৭-০৯৯৫,bangla,bn_district_one_line,b1794c98fe29e572,synthetic,val
+data/synthetic/images/val/b1c64572f902ce90_00.png,কক্সবাজার-র ৪৯-৪৮৭৪,bangla,bn_district_two_line,b1c64572f902ce90,synthetic,val
+data/synthetic/images/val/b1c765f1ba1f6563_00.png,কুড়িগ্রাম-ঠ ৫৬-৯৩৪০,bangla,bn_district_one_line,b1c765f1ba1f6563,synthetic,val
+data/synthetic/images/val/b2a7f7a6fdce8dcc_00.png,মাগুরা-য ৭২-৭২২৭,bangla,bn_district_one_line,b2a7f7a6fdce8dcc,synthetic,val
+data/synthetic/images/val/b2ef26b774b103d5_00.png,কিশোরগঞ্জ-জ ৯১-৫০০৩,bangla,bn_district_one_line,b2ef26b774b103d5,synthetic,val
+data/synthetic/images/val/b425d313bb077bb6_00.png,গোপালগঞ্জ-ম ৬৭-৩৫৮৩,bangla,bn_district_one_line,b425d313bb077bb6,synthetic,val
+data/synthetic/images/val/b4c6dc4867f5737a_00.png,PABNA-MA 15-7651,english,en_district_one_line,b4c6dc4867f5737a,synthetic,val
+data/synthetic/images/val/b5674db7c5fab749_00.png,জামালপুর-ণ ৬২-২৫২৮,bangla,bn_district_one_line,b5674db7c5fab749,synthetic,val
+data/synthetic/images/val/b5709b38f7780ea6_00.png,সিলেট মেট্রো-ল ৬৯-৮৪৮৪,bangla,bn_metro_two_line,b5709b38f7780ea6,synthetic,val
+data/synthetic/images/val/b609e8edf9cea67b_00.png,BARGUNA-SA 54-6561,english,en_district_one_line,b609e8edf9cea67b,synthetic,val
+data/synthetic/images/val/b64828aaba4fe8d7_00.png,গাইবান্ধা-য ৭২-৪১৮২,bangla,bn_district_one_line,b64828aaba4fe8d7,synthetic,val
+data/synthetic/images/val/b6f4ebd2cb55a37a_00.png,চুয়াডাঙ্গা-ঘ ১৮-৩২৪৫,bangla,bn_district_one_line,b6f4ebd2cb55a37a,synthetic,val
+data/synthetic/images/val/b70e5747ecfba059_00.png,৭৬-৫৪৩৭,bangla,bn_numeric,b70e5747ecfba059,synthetic,val
+data/synthetic/images/val/b8e6311c53f4e629_00.png,৬১-৯৫৬২,bangla,bn_numeric,b8e6311c53f4e629,synthetic,val
+data/synthetic/images/val/b92fec072bb39f89_00.png,SYLHET-JA 55-6730,english,en_district_two_line,b92fec072bb39f89,synthetic,val
+data/synthetic/images/val/b937d7ccde9812bf_00.png,PABNA-LA 30-7558,english,en_district_one_line,b937d7ccde9812bf,synthetic,val
+data/synthetic/images/val/bae9203c1c5cb328_00.png,ঝিনাইদহ-ফ ১১-২৩৫৭,bangla,bn_district_two_line,bae9203c1c5cb328,synthetic,val
+data/synthetic/images/val/bd3438201fc9a066_00.png,পটুয়াখালী-থ ৭২-২২০৭,bangla,bn_district_one_line,bd3438201fc9a066,synthetic,val
+data/synthetic/images/val/be13bcaa1c024f88_00.png,রংপুর-ব ৮৩-৪১৫৮,bangla,bn_district_two_line,be13bcaa1c024f88,synthetic,val
+data/synthetic/images/val/c05756d424571fc1_00.png,ঢাকা-চ ৩১-৩৩৮১,bangla,bn_district_one_line,c05756d424571fc1,synthetic,val
+data/synthetic/images/val/c0d0238f17bac43d_00.png,জামালপুর-গ ৩০-১৬৩২,bangla,bn_district_one_line,c0d0238f17bac43d,synthetic,val
+data/synthetic/images/val/c18e8df787c212cb_00.png,MYMENSINGH-BA 12-1648,english,en_district_two_line,c18e8df787c212cb,synthetic,val
+data/synthetic/images/val/c1c2a4fc1b08e9ec_00.png,কুষ্টিয়া-থ ৭৭-২৪৮০,bangla,bn_district_one_line,c1c2a4fc1b08e9ec,synthetic,val
+data/synthetic/images/val/c2772f69d6e762a4_00.png,বরিশাল-গ ৭৩-৯০৫৩,bangla,bn_district_one_line,c2772f69d6e762a4,synthetic,val
+data/synthetic/images/val/c2a5cc3d01dd72a3_00.png,ময়মনসিংহ-ভ ২০-৮২১৯,bangla,bn_district_one_line,c2a5cc3d01dd72a3,synthetic,val
+data/synthetic/images/val/c387780a6b88f725_00.png,গাজীপুর-ণ ৩০-৮১১৭,bangla,bn_district_one_line,c387780a6b88f725,synthetic,val
+data/synthetic/images/val/c3c0cb9c1c989c77_00.png,DHAKA METRO-THA 22-0037,english,en_metro_one_line,c3c0cb9c1c989c77,synthetic,val
+data/synthetic/images/val/c5e22b963432b5ca_00.png,কুমিল্লা-ঢ ৪২-৭৬১১,bangla,bn_district_one_line,c5e22b963432b5ca,synthetic,val
+data/synthetic/images/val/c689033e2694e388_00.png,ঝালকাঠি-চ ২০-০৮৫৫,bangla,bn_district_two_line,c689033e2694e388,synthetic,val
+data/synthetic/images/val/c6cb7ff8d8e75914_00.png,মুন্সিগঞ্জ-ঢ ২৫-০৫৬৭,bangla,bn_district_one_line,c6cb7ff8d8e75914,synthetic,val
+data/synthetic/images/val/c7bfd0702b0b9042_00.png,কিশোরগঞ্জ-ফ ১৭-৯৩৭৯,bangla,bn_district_two_line,c7bfd0702b0b9042,synthetic,val
+data/synthetic/images/val/c80f58d869123e25_00.png,শরীয়তপুর-ট ৩৬-২৬৫৪,bangla,bn_district_two_line,c80f58d869123e25,synthetic,val
+data/synthetic/images/val/c830d95cfede89d8_00.png,শেরপুর-ছ ৯১-২২৮৯,bangla,bn_district_two_line,c830d95cfede89d8,synthetic,val
+data/synthetic/images/val/c8524acbb0edc814_00.png,ঠাকুরগাঁও-শ ৭০-৩৫৭১,bangla,bn_district_two_line,c8524acbb0edc814,synthetic,val
+data/synthetic/images/val/c87b5d1dd924879f_00.png,NOAKHALI-NA 50-6908,english,en_district_one_line,c87b5d1dd924879f,synthetic,val
+data/synthetic/images/val/c9ba585838c614e9_00.png,SUNAMGANJ-JA 91-0574,english,en_district_two_line,c9ba585838c614e9,synthetic,val
+data/synthetic/images/val/cac7f7e9ba0d69e0_00.png,নাটোর-ছ ৯১-৮২৭৪,bangla,bn_district_one_line,cac7f7e9ba0d69e0,synthetic,val
+data/synthetic/images/val/cb7f3baf9d665590_00.png,নওগাঁ-গ ৬৬-০৯৬০,bangla,bn_district_one_line,cb7f3baf9d665590,synthetic,val
+data/synthetic/images/val/cbc71d75797bd0f6_00.png,MOULVIBAZAR-JHA 18-6296,english,en_district_one_line,cbc71d75797bd0f6,synthetic,val
+data/synthetic/images/val/cbfb8ae0f76073d5_00.png,গাইবান্ধা-ছ ৬২-৫২০৮,bangla,bn_district_two_line,cbfb8ae0f76073d5,synthetic,val
+data/synthetic/images/val/cc4b13603c6aee9f_00.png,খুলনা মেট্রো-ঢ ৫৫-০৭৯২,bangla,bn_metro_one_line,cc4b13603c6aee9f,synthetic,val
+data/synthetic/images/val/cc813528f3400ac6_00.png,রাঙ্গামাটি-ছ ৬৫-৪৩৮৯,bangla,bn_district_one_line,cc813528f3400ac6,synthetic,val
+data/synthetic/images/val/cc9cb6d4bcb3e8b2_00.png,মৌলভীবাজার-ম ৫৩-২০৩৩,bangla,bn_district_two_line,cc9cb6d4bcb3e8b2,synthetic,val
+data/synthetic/images/val/cdad4e0ca2f96cdf_00.png,হবিগঞ্জ-ঠ ১১-৭৭৮৫,bangla,bn_district_one_line,cdad4e0ca2f96cdf,synthetic,val
+data/synthetic/images/val/ceb97320838db8fa_00.png,রংপুর-ণ ৪৬-০৪৭২,bangla,bn_district_two_line,ceb97320838db8fa,synthetic,val
+data/synthetic/images/val/cef19b5cae7cbc06_00.png,ময়মনসিংহ মেট্রো-ট ৮৭-০৬৫০,bangla,bn_metro_two_line,cef19b5cae7cbc06,synthetic,val
+data/synthetic/images/val/cf000b3d265c4ce0_00.png,SIRAJGANJ-DA 29-2620,english,en_district_one_line,cf000b3d265c4ce0,synthetic,val
+data/synthetic/images/val/cf133edb15531240_00.png,৫৫-৮১৬৩,bangla,bn_numeric,cf133edb15531240,synthetic,val
+data/synthetic/images/val/cf30754e096f3d55_00.png,SHERPUR-CHA 98-2577,english,en_district_one_line,cf30754e096f3d55,synthetic,val
+data/synthetic/images/val/cf45aebc86dfa030_00.png,মুন্সিগঞ্জ-ল ১৭-৯৯২৬,bangla,bn_district_two_line,cf45aebc86dfa030,synthetic,val
+data/synthetic/images/val/cf8ef07f0aad3934_00.png,ঢাকা-চ ৪৬-৫৩০৭,bangla,bn_district_two_line,cf8ef07f0aad3934,synthetic,val
+data/synthetic/images/val/d0704612f3fe83fe_00.png,বান্দরবান-ঝ ১১-৯২৫৪,bangla,bn_district_two_line,d0704612f3fe83fe,synthetic,val
+data/synthetic/images/val/d0955497a6adc462_00.png,সুনামগঞ্জ-ফ ৪৯-২০১৯,bangla,bn_district_one_line,d0955497a6adc462,synthetic,val
+data/synthetic/images/val/d1a687420914e9d2_00.png,NARSINGDI-KHA 70-9448,english,en_district_two_line,d1a687420914e9d2,synthetic,val
+data/synthetic/images/val/d25952aba4dc2bd0_00.png,CHUADANGA-HA 74-6039,english,en_district_one_line,d25952aba4dc2bd0,synthetic,val
+data/synthetic/images/val/d29c8eada751b1ec_00.png,70-5714,english,en_numeric,d29c8eada751b1ec,synthetic,val
+data/synthetic/images/val/d30d19b07f7c98fa_00.png,চাঁদপুর-জ ৫৩-৭৬৮৮,bangla,bn_district_one_line,d30d19b07f7c98fa,synthetic,val
+data/synthetic/images/val/d37f358fc4aa5c1a_00.png,গোপালগঞ্জ-ম ১৮-৩৫৩৬,bangla,bn_district_one_line,d37f358fc4aa5c1a,synthetic,val
+data/synthetic/images/val/d3e37add14d01d96_00.png,ব্রাহ্মণবাড়িয়া-শ ৪৫-২১৩৪,bangla,bn_district_one_line,d3e37add14d01d96,synthetic,val
+data/synthetic/images/val/d570d5e382dc72a0_00.png,শেরপুর-গ ৮৪-৯৭৩৬,bangla,bn_district_two_line,d570d5e382dc72a0,synthetic,val
+data/synthetic/images/val/d6dcfc5cb27056c9_00.png,ভোলা-ব ৭৪-০০৫৭,bangla,bn_district_one_line,d6dcfc5cb27056c9,synthetic,val
+data/synthetic/images/val/d70a5a49bb0d0512_00.png,শেরপুর-ছ ২৮-৯৫১৯,bangla,bn_district_two_line,d70a5a49bb0d0512,synthetic,val
+data/synthetic/images/val/d81979bcd7dafb71_00.png,29-1138,english,en_numeric,d81979bcd7dafb71,synthetic,val
+data/synthetic/images/val/d8470f11b0012e0d_00.png,নড়াইল-ণ ৮৮-১৮০২,bangla,bn_district_one_line,d8470f11b0012e0d,synthetic,val
+data/synthetic/images/val/d963d75f1cd70cc3_00.png,জামালপুর-চ ৩৪-৬৫৯৫,bangla,bn_district_two_line,d963d75f1cd70cc3,synthetic,val
+data/synthetic/images/val/d97bbb7a837aa44f_00.png,নীলফামারী-য ৫২-৮৬৩৩,bangla,bn_district_two_line,d97bbb7a837aa44f,synthetic,val
+data/synthetic/images/val/d9da1927c4bc25fc_00.png,SUNAMGANJ-NA 90-1447,english,en_district_one_line,d9da1927c4bc25fc,synthetic,val
+data/synthetic/images/val/da5e4cf2ac1939f4_00.png,বরগুনা-ব ৭১-৯৫৯১,bangla,bn_district_two_line,da5e4cf2ac1939f4,synthetic,val
+data/synthetic/images/val/dacc1f659c65db11_00.png,KISHOREGANJ-RA 20-9858,english,en_district_one_line,dacc1f659c65db11,synthetic,val
+data/synthetic/images/val/db00169377f81faa_00.png,BHOLA-GHA 95-5496,english,en_district_two_line,db00169377f81faa,synthetic,val
+data/synthetic/images/val/db59c46a80f421b7_00.png,কুমিল্লা-ত ৮৬-৭৩০২,bangla,bn_district_two_line,db59c46a80f421b7,synthetic,val
+data/synthetic/images/val/dc0a3e127df95c09_00.png,লক্ষ্মীপুর-ধ ৭৮-৭৪১৪,bangla,bn_district_two_line,dc0a3e127df95c09,synthetic,val
+data/synthetic/images/val/de3e1abbebc6df8b_00.png,SHARIATPUR-BHA 78-0764,english,en_district_one_line,de3e1abbebc6df8b,synthetic,val
+data/synthetic/images/val/deaaa58587c3d2e5_00.png,ঠাকুরগাঁও-ট ৮২-৮৩৬৮,bangla,bn_district_two_line,deaaa58587c3d2e5,synthetic,val
+data/synthetic/images/val/df069d4d383582f2_00.png,HABIGANJ-BA 66-8097,english,en_district_two_line,df069d4d383582f2,synthetic,val
+data/synthetic/images/val/e009c223cc999429_00.png,বরিশাল মেট্রো-ট ৭২-৮৬৩৭,bangla,bn_metro_one_line,e009c223cc999429,synthetic,val
+data/synthetic/images/val/e0de71c09f7c262f_00.png,ব্রাহ্মণবাড়িয়া-থ ৪৮-৫৭৫৮,bangla,bn_district_one_line,e0de71c09f7c262f,synthetic,val
+data/synthetic/images/val/e1323ecafd1284d9_00.png,নওগাঁ-ম ৭৭-০৯৩০,bangla,bn_district_one_line,e1323ecafd1284d9,synthetic,val
+data/synthetic/images/val/e257d471ac4bcbc6_00.png,মৌলভীবাজার-ঢ ৪৮-২৭৬৩,bangla,bn_district_two_line,e257d471ac4bcbc6,synthetic,val
+data/synthetic/images/val/e27325875f1aeb2e_00.png,কুষ্টিয়া-জ ২৪-১২৫৯,bangla,bn_district_one_line,e27325875f1aeb2e,synthetic,val
+data/synthetic/images/val/e283fd12a4130b18_00.png,NARAIL-DA 93-3146,english,en_district_one_line,e283fd12a4130b18,synthetic,val
+data/synthetic/images/val/e2d62c69febae82b_00.png,পটুয়াখালী-ড ৫৪-০১১২,bangla,bn_district_two_line,e2d62c69febae82b,synthetic,val
+data/synthetic/images/val/e39d035c1c144e04_00.png,ঠাকুরগাঁও-ছ ৬৫-৮৫৪৪,bangla,bn_district_one_line,e39d035c1c144e04,synthetic,val
+data/synthetic/images/val/e3be474f569fc148_00.png,BARGUNA-FA 71-1907,english,en_district_one_line,e3be474f569fc148,synthetic,val
+data/synthetic/images/val/e54d43a9b406b65c_00.png,SATKHIRA-JA 72-5659,english,en_district_one_line,e54d43a9b406b65c,synthetic,val
+data/synthetic/images/val/e63f78b3d71b87b9_00.png,নড়াইল-চ ৩২-৩৭২৭,bangla,bn_district_two_line,e63f78b3d71b87b9,synthetic,val
+data/synthetic/images/val/e963b5ebadb82604_00.png,BARGUNA-PA 56-6767,english,en_district_one_line,e963b5ebadb82604,synthetic,val
+data/synthetic/images/val/e9fbc5720e8d5127_00.png,সিলেট-ভ ২৫-৬০১২,bangla,bn_district_one_line,e9fbc5720e8d5127,synthetic,val
+data/synthetic/images/val/eba44c5c4c680b51_00.png,৯৫-৪৩৭৪,bangla,bn_numeric,eba44c5c4c680b51,synthetic,val
+data/synthetic/images/val/ec1480e56056bc2e_00.png,CHUADANGA-CHA 80-7682,english,en_district_two_line,ec1480e56056bc2e,synthetic,val
+data/synthetic/images/val/ecdf5f85161361eb_00.png,যশোর-ঘ ৮৬-৮৮৫৩,bangla,bn_district_two_line,ecdf5f85161361eb,synthetic,val
+data/synthetic/images/val/ed8d9246413cbb0c_00.png,ময়মনসিংহ-ঘ ৯৯-০৮৯৪,bangla,bn_district_one_line,ed8d9246413cbb0c,synthetic,val
+data/synthetic/images/val/ed9c4171585f454a_00.png,কুড়িগ্রাম-ক ৪৪-৯০৩৬,bangla,bn_district_one_line,ed9c4171585f454a,synthetic,val
+data/synthetic/images/val/eebbeb68d39812b1_00.png,নারায়ণগঞ্জ-ঝ ৫৭-১৭৭৯,bangla,bn_district_two_line,eebbeb68d39812b1,synthetic,val
+data/synthetic/images/val/eedd0c30f80896e9_00.png,BOGURA-BHA 81-6662,english,en_district_one_line,eedd0c30f80896e9,synthetic,val
+data/synthetic/images/val/efc5e891ae9fc825_00.png,মাদারীপুর-প ৯২-৭৫৮০,bangla,bn_district_two_line,efc5e891ae9fc825,synthetic,val
+data/synthetic/images/val/f0acc10d1b654b1a_00.png,দিনাজপুর-ম ৬৫-৩০৫৮,bangla,bn_district_one_line,f0acc10d1b654b1a,synthetic,val
+data/synthetic/images/val/f0c0eb34b0ff229a_00.png,কুষ্টিয়া-চ ৪৫-৪১৭৭,bangla,bn_district_two_line,f0c0eb34b0ff229a,synthetic,val
+data/synthetic/images/val/f0f8183bd9d7a926_00.png,মৌলভীবাজার-য ৬৮-৪৫৫৬,bangla,bn_district_one_line,f0f8183bd9d7a926,synthetic,val
+data/synthetic/images/val/f1c89b5e792e19fb_00.png,পঞ্চগড়-ব ৩১-০৫৫৫,bangla,bn_district_two_line,f1c89b5e792e19fb,synthetic,val
+data/synthetic/images/val/f1cc6752f0b77b3d_00.png,৬৫-১৬১৭,bangla,bn_numeric,f1cc6752f0b77b3d,synthetic,val
+data/synthetic/images/val/f1fb609613add3d5_00.png,নাটোর-ছ ২২-৮০৯৩,bangla,bn_district_one_line,f1fb609613add3d5,synthetic,val
+data/synthetic/images/val/f22cdb38fcaec2d2_00.png,নড়াইল-খ ৩৮-৪৭১১,bangla,bn_district_two_line,f22cdb38fcaec2d2,synthetic,val
+data/synthetic/images/val/f2dc94d2036b0c5d_00.png,৫৩-১২০৪,bangla,bn_numeric,f2dc94d2036b0c5d,synthetic,val
+data/synthetic/images/val/f4fa5a2a8b273a16_00.png,লালমনিরহাট-প ৭৭-৪০৪৬,bangla,bn_district_two_line,f4fa5a2a8b273a16,synthetic,val
+data/synthetic/images/val/f55592c2e5757952_00.png,টাঙ্গাইল-দ ৩৫-২৯৫০,bangla,bn_district_one_line,f55592c2e5757952,synthetic,val
+data/synthetic/images/val/f594b25f7a45156e_00.png,মৌলভীবাজার-চ ৬৬-৯৩০০,bangla,bn_district_one_line,f594b25f7a45156e,synthetic,val
+data/synthetic/images/val/f6a5ed1c435a6b9c_00.png,কুড়িগ্রাম-স ২৩-৫৪৫৩,bangla,bn_district_two_line,f6a5ed1c435a6b9c,synthetic,val
+data/synthetic/images/val/f6fbb9a239bbaf48_00.png,BOGURA-DHA 98-9922,english,en_district_two_line,f6fbb9a239bbaf48,synthetic,val
+data/synthetic/images/val/f756c8872f7cb9d8_00.png,জয়পুরহাট-দ ৭৬-৬৬৮৩,bangla,bn_district_one_line,f756c8872f7cb9d8,synthetic,val
+data/synthetic/images/val/f7bc5465ef71c5c1_00.png,GAIBANDHA-JA 21-6766,english,en_district_one_line,f7bc5465ef71c5c1,synthetic,val
+data/synthetic/images/val/f7d4f5092eeceaf3_00.png,RAJBARI-DHA 47-5994,english,en_district_two_line,f7d4f5092eeceaf3,synthetic,val
+data/synthetic/images/val/f8cfb7b2c905337e_00.png,ফরিদপুর-দ ৬৪-৮১৭৩,bangla,bn_district_one_line,f8cfb7b2c905337e,synthetic,val
+data/synthetic/images/val/f92008a832e77c7f_00.png,TANGAIL-NA 47-7604,english,en_district_one_line,f92008a832e77c7f,synthetic,val
+data/synthetic/images/val/fb272954be135a71_00.png,রাজবাড়ী-ফ ৩৯-২৪৩১,bangla,bn_district_one_line,fb272954be135a71,synthetic,val
+data/synthetic/images/val/fd368fa93f1b7fe2_00.png,BRAHMANBARIA-NA 60-3307,english,en_district_one_line,fd368fa93f1b7fe2,synthetic,val
+data/synthetic/images/val/fe0b147356cfbc96_00.png,চাঁদপুর-য ৬৩-৪০৩২,bangla,bn_district_one_line,fe0b147356cfbc96,synthetic,val
+data/synthetic/images/val/fe6f2852d4da80b7_00.png,সিলেট মেট্রো-ভ ৬৩-৪৯৭২,bangla,bn_metro_one_line,fe6f2852d4da80b7,synthetic,val
+data/synthetic/images/val/fe700a01e7d2f10d_00.png,৭৬-২৮৪৮,bangla,bn_numeric,fe700a01e7d2f10d,synthetic,val

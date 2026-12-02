@@ -1,0 +1,43 @@
+{
+  "format": "openvino-ir",
+  "xml_name": "plate_crnn.xml",
+  "checkpoint": "/home/faysal/Documents/Projects/bangla-plate-trainer-ov/checkpoints/real_ft/best_model.pt",
+  "img_height": 32,
+  "max_width": 320,
+  "charset_size": 137,
+  "num_classes": 138,
+  "blank_index": 0,
+  "model_kwargs": {
+    "num_classes": 138,
+    "cnn_widths": [
+      32,
+      64,
+      96,
+      128,
+      128
+    ],
+    "rnn_type": "lstm",
+    "rnn_hidden": 96,
+    "rnn_layers": 2,
+    "dropout": 0.15
+  },
+  "width_reduction": 4,
+  "fp16_weights": true,
+  "input_names": [
+    "images"
+  ],
+  "output_names": [
+    "log_probs"
+  ],
+  "created_at": "2026-11-23T11:27:33.518136+00:00",
+  "torch_version": "2.13.0+cu130",
+  "openvino_version": "2026.4.0-22959-99c81491cc3-releases/2026/4",
+  "onnx_version": "1.23.2",
+  "source_epoch": 75,
+  "source_metrics": {
+    "loss": 2.0986844419267743,
+    "cer": 0.4146602461209203,
+    "exact": 0.43226600985221675,
+    "samples": 812.0
+  }
+}

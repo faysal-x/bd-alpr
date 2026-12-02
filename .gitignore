@@ -1,0 +1,37 @@
+# Virtual environments
+venv/
+venv311/
+venv312/
+
+# Python / pytest caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Datasets and archives (training material, not runtime input)
+Datasets/
+*.zip
+data/raw_real/
+data/nationwide_strips/
+data/text_rec_nationwide.zip
+
+# Training exports
+exports/
+
+# Runtime output
+results/
+outputs/*
+# Two example result cards are part of the README
+!outputs/a_result.jpg
+!outputs/d_result.jpg
+
+# Stray pip output captured as files
+/=3.0.0
+/=4.8.0
+/=6.0
+5_debug.png
+
+# Local tooling state
+.freebuff/
